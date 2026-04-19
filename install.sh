@@ -39,4 +39,13 @@ if [[ -f "$ROOT/home/.tmux.conf" ]]; then
 	echo "Linked ~/.tmux.conf"
 fi
 
+if [[ -f "$ROOT/AGENTS.md" ]]; then
+	ln -sfn "$ROOT/AGENTS.md" "$CONFIG/AGENTS.md"
+	echo "Linked $CONFIG/AGENTS.md"
+fi
+if [[ -f "$ROOT/CLAUDE.md" ]]; then
+	ln -sfn "$ROOT/CLAUDE.md" "$CONFIG/CLAUDE.md"
+	echo "Linked $CONFIG/CLAUDE.md"
+fi
+
 echo "Done. Config paths under $CONFIG now point into $ROOT"
