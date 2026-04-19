@@ -1,0 +1,6 @@
+# Tokyo Night — one flag per line; apply-theme.sh copies to ~/.config/brave-flags.conf.
+# Dark *browser chrome* (not full Tokyo Night palette).
+# "Use device theme" only toggles light/dark from the OS; it cannot paint TN purple/blue. For that, install a dark theme in brave://settings/appearance or the Web Store.
+# Web page colors are unchanged unless you use brave://flags (e.g. auto dark for content).
+--force-dark-mode
+--enable-features=WebUIDarkMode

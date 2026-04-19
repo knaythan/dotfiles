@@ -1,0 +1,235 @@
+// Omarchy-style palette; layout: launcher + Spotify | workspaces + indicators | system tray
+//
+// Cava was removed from modules-left: with Hyprland 0.54+ it prevents GTK tooltips on the entire bar
+// (Waybar #4909). Re-enable only if you accept broken tooltips or upstream fixes the interaction.
+{
+  "reload_style_on_change": true,
+  "layer": "top",
+  "position": "top",
+  "spacing": 6,
+  "height": 54,
+  "margin": "3 3 0 3",
+  "fixed-center": true,
+
+  "modules-left": [
+    "custom/omarchy",
+    "custom/spotify",
+    "custom/cava"
+  ],
+  "modules-center": [
+    "hyprland/workspaces",
+    "custom/screenrecording-indicator",
+    "custom/idle-indicator",
+    "custom/notification-silencing-indicator"
+  ],
+  "modules-right": [
+    "memory",
+    "bluetooth",
+    "network",
+    "custom/brightness-ddcci",
+    "pulseaudio",
+    "custom/clock",
+    "battery"
+  ],
+
+  "hyprland/workspaces": {
+    "on-click": "activate",
+    "format": "{icon}",
+    "format-icons": {
+      "default": "",
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "0",
+      "active": "󱓻"
+    },
+    "persistent-workspaces": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": [],
+      "9": [],
+      "10": []
+    }
+  },
+
+  "custom/omarchy": {
+    "format": "󰙀",
+    "on-click": "rofi -show drun -show-icons",
+    "on-click-right": "alacritty",
+    "tooltip-format": "App launcher\nRight-click: terminal"
+  },
+
+  "custom/spotify": {
+    "exec": "bash /home/nayte/.config/waybar/scripts/spotify.sh",
+    "return-type": "json",
+    "format": "{text}",
+    "interval": 2,
+    "escape": false,
+    "on-click": "bash /home/nayte/.config/waybar/scripts/spotify-click.sh",
+    "tooltip": true
+  },
+
+  "custom/cava": {
+    "exec": "bash /home/nayte/.config/waybar/scripts/cava.sh",
+    "format": "{}",
+    "on-click": "bash /home/nayte/.config/waybar/scripts/spotify-click.sh"
+  },
+
+  "memory": {
+    "interval": 5,
+    "format": "󰘚\u00a0\u00a0{percentage}%\u00a0\u00a0({used:0.1f}\u00a0GiB)",
+    "tooltip-format": "{used:0.1f} GiB used of {total:0.1f} GiB ({percentage}%)\n{avail:0.1f} GiB available"
+  },
+
+  "wlr/taskbar": {
+    "format": "{icon}",
+    "icon-size": 26,
+    "tooltip-format": "{title}",
+    "tooltip": true,
+    "all-outputs": true,
+    "on-click": "activate",
+    "on-click-middle": "close"
+  },
+
+  "custom/clock": {
+    "exec": "bash /home/nayte/.config/waybar/scripts/clock.sh",
+    "format": "{}",
+    "interval": 1,
+    "tooltip": true,
+    "on-click": "/home/nayte/.config/hypr/scripts/launch-calendar.sh",
+    "on-click-right": "bash /home/nayte/.config/waybar/scripts/clock-toggle.sh"
+  },
+
+  "network": {
+    "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+    "format": "{icon}",
+    "format-wifi": "{icon}",
+    "format-ethernet": "󰀂",
+    "format-disconnected": "󰤮",
+    "tooltip-format-wifi": "{essid} ({frequency} GHz)\n⇣{bandwidthDownBytes} ⇡{bandwidthUpBytes}",
+    "tooltip-format-ethernet": "⇣{bandwidthDownBytes} ⇡{bandwidthUpBytes}",
+    "tooltip-format-disconnected": "Disconnected",
+    "interval": 3,
+    "spacing": 1,
+    "on-click": "/home/nayte/.config/hypr/scripts/launch-nmtui.sh"
+  },
+
+  "battery": {
+    "interval": 5,
+    "format": "{icon}\u00a0{capacity}",
+    "format-charging": "{icon}\u00a0{capacity}",
+    "format-plugged": "\u00a0{capacity}",
+    "format-full": "{icon}\u00a0{capacity}",
+    "format-icons": {
+      "charging": ["󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"],
+      "default": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
+    },
+    "tooltip-format": "{capacity} · {power}W · {time}",
+    "tooltip-format-charging": "Charging · {capacity} · {power}W · {time}",
+    "tooltip-format-discharging": "Discharging · {capacity} · {power}W · {time}",
+    "states": {
+      "warning": 20,
+      "critical": 10
+    },
+    "on-click": "/home/nayte/.config/hypr/scripts/launch-powermenu.sh",
+    "on-click-right": "/home/nayte/.config/hypr/scripts/launch-powermenu.sh"
+  },
+
+  "bluetooth": {
+    "format": "",
+    "format-off": "󰂲",
+    "format-disabled": "󰂲",
+    "format-connected": "󰂱",
+    "format-no-controller": "󰂲",
+    "tooltip-format": "Devices connected: {num_connections}",
+    "on-click": "/home/nayte/.config/hypr/scripts/launch-bluetui.sh"
+  },
+
+  "custom/brightness-ddcci": {
+    "return-type": "json",
+    "exec": "bash /home/nayte/.config/waybar/scripts/brightnessctl-waybar.sh",
+    "exec-if": "command -v brightnessctl >/dev/null 2>&1 && brightnessctl -m 2>/dev/null | grep -q .",
+    "interval": 2,
+    "exec-on-event": false,
+    "format": "{text}",
+    "on-scroll-up": "/home/nayte/.config/hypr/scripts/swayosd-wrapped.sh --device ddcci17 --brightness +5",
+    "on-scroll-down": "/home/nayte/.config/hypr/scripts/swayosd-wrapped.sh --device ddcci17 --brightness -5",
+    "tooltip": true,
+    "cursor": true
+  },
+
+  "pulseaudio": {
+    "format": "{icon}\u00a0\u00a0{volume}",
+    "format-bluetooth": "{icon}\u00a0\u00a0{volume}",
+    "format-muted": "\u00a0\u00a0{volume}",
+    "format-bluetooth-muted": "\u00a0\u00a0{volume}",
+    "on-click": "/home/nayte/.config/hypr/scripts/launch-wiremix.sh",
+    "on-click-right": "pamixer -t",
+    "tooltip-format": "Playing at {volume}",
+    "scroll-step": 5,
+    "format-icons": {
+      "headphone": "",
+      "headset": "",
+      "default": ["", "", ""]
+    }
+  },
+
+  "group/tray-expander": {
+    "orientation": "inherit",
+    "drawer": {
+      "transition-duration": 600,
+      "children-class": "tray-group-item"
+    },
+    "modules": ["custom/expand-icon", "tray"]
+  },
+
+  "custom/expand-icon": {
+    "format": "",
+    "tooltip": false,
+    "on-scroll-up": "",
+    "on-scroll-down": "",
+    "on-scroll-left": "",
+    "on-scroll-right": ""
+  },
+
+  "custom/screenrecording-indicator": {
+    "exec": "/home/nayte/.config/waybar/scripts/screen-recording.sh",
+    "signal": 8,
+    "return-type": "json",
+    "interval": 3,
+    "on-click": "sh -c 'pkill -f gpu-screen-recorder 2>/dev/null; pkill -x wf-recorder 2>/dev/null; true'"
+  },
+
+  "custom/idle-indicator": {
+    "exec": "/home/nayte/.config/waybar/scripts/idle.sh",
+    "signal": 9,
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "sh -c 'if pgrep -x hypridle >/dev/null; then killall hypridle; else command -v hypridle >/dev/null && hypridle & fi'"
+  },
+
+  "custom/notification-silencing-indicator": {
+    "exec": "/home/nayte/.config/waybar/scripts/notification-silencing.sh",
+    "signal": 10,
+    "return-type": "json",
+    "interval": 10,
+    "on-click": "sh -c 'command -v makoctl >/dev/null || exit 0; if makoctl mode 2>/dev/null | grep -q do-not-disturb; then makoctl mode default 2>/dev/null; else makoctl mode do-not-disturb 2>/dev/null; fi'"
+  },
+
+  "tray": {
+    "icon-size": 24,
+    "spacing": 14,
+    "show-passive-items": true
+  }
+}

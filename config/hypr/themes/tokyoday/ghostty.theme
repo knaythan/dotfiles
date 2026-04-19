@@ -1,0 +1,23 @@
+# Tokyo Day — applied to ~/.config/ghostty/themes/active by apply-theme.sh
+palette = 0=#e9ecf5
+palette = 1=#8c4351
+palette = 2=#485e30
+palette = 3=#8f5e15
+palette = 4=#34548a
+palette = 5=#5a4a78
+palette = 6=#166775
+palette = 7=#343b58
+palette = 8=#d5d9e9
+palette = 9=#8c4351
+palette = 10=#485e30
+palette = 11=#8f5e15
+palette = 12=#34548a
+palette = 13=#5a4a78
+palette = 14=#166775
+palette = 15=#1a1b26
+background = #e8eaf4
+foreground = #343b58
+cursor-color = #343b58
+cursor-text = #e8eaf4
+selection-background = #c9cee8
+selection-foreground = #343b58

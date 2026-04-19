@@ -1,0 +1,23 @@
+/* Tokyo Day — light bar (paired with style.css @import) */
+@define-color foreground #343b58;
+@define-color background #dce0ef;
+@define-color background_bar alpha(#e8eaf4, 0.68);
+@define-color taskbar_hover_bg alpha(#1a1b26, 0.06);
+@define-color taskbar_active_bg alpha(#3d59a1, 0.2);
+@define-color taskbar_active_hover_bg alpha(#3d59a1, 0.28);
+
+@define-color clock_primary #1a1b26;
+@define-color clock_muted #565f89;
+@define-color media_progress_pill_bg alpha(#3d59a1, 0.22);
+@define-color module_muted #6a7394;
+/* Light popups: readable on the light bar (wifi, battery, etc.) */
+@define-color tooltip_background alpha(#f4f6fd, 0.97);
+@define-color tooltip_foreground #1a1b26;
+@define-color tooltip_border alpha(#3d59a1, 0.28);
+@define-color menu_separator alpha(#565f89, 0.4);
+
+@define-color accent #3d59a1;
+@define-color accent_hover_border alpha(#343b58, 0.22);
+@define-color accent_active_hover_border alpha(#3d59a1, 0.45);
+@define-color indicator_alert #c03737;
+@define-color indicator_blink_bg #d9554f;

@@ -1,0 +1,61 @@
+/* SwayOSD — Tokyo Day (light) */
+window#osd {
+  border-radius: 16px;
+  border: 1px solid rgba(86, 95, 137, 0.35);
+  background: rgba(232, 234, 244, 0.94);
+  box-shadow: 0 8px 28px rgba(26, 27, 38, 0.12);
+}
+
+window#osd #container {
+  margin: 20px 24px;
+  min-width: 300px;
+}
+
+window#osd image,
+window#osd label {
+  color: #343b58;
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Symbols Nerd Font Mono",
+    monospace;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+window#osd progressbar:disabled,
+window#osd image:disabled {
+  opacity: 0.45;
+}
+
+window#osd progressbar,
+window#osd segmentedprogress {
+  min-height: 8px;
+  border-radius: 999px;
+  background: transparent;
+  border: none;
+}
+
+window#osd trough,
+window#osd segment {
+  min-height: inherit;
+  border-radius: inherit;
+  border: none;
+  background: rgba(52, 59, 88, 0.12);
+}
+
+window#osd progress,
+window#osd segment.active {
+  min-height: inherit;
+  border-radius: inherit;
+  border: none;
+  background: #3d59a1;
+}
+
+window#osd segment {
+  margin-left: 8px;
+}
+
+window#osd segment:first-child {
+  margin-left: 0;
+}

@@ -1,0 +1,2263 @@
+[2026-03-27T09:48:14.029Z] [info] 5.2.5
+[2026-03-27T09:48:14.566Z] [error] Cannot set as default protocol client for wootwoot
+[2026-03-27T09:48:14.606Z] [error] Cannot set as default protocol client for web+wootwoot
+[2026-03-27T09:48:14.828Z] [debug] Navigated, listening to 'console-message'
+[2026-03-27T09:48:15.182Z] [warn] (electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-03-27T09:48:15.182Z] [debug] Initializing Electron integration
+[2026-03-27T09:48:15.182Z] [debug] WebContents wants to disable listening to 'console-message'
+[2026-03-27T09:48:15.183Z] [debug] In-browser logging applied
+[2026-03-27T09:48:15.183Z] [debug] Electron integration initialized
+[2026-03-27T09:48:15.183Z] [info] Environment integration initialized
+[2026-03-27T09:48:15.201Z] [debug] Attempt Init
+[2026-03-27T09:48:15.202Z] [debug] Setting in focus to  false
+[2026-03-27T09:48:15.361Z] [debug] [RenderApp] loaded:  false
+[2026-03-27T09:48:15.362Z] [debug] [RenderApp] Complete
+[2026-03-27T09:48:15.365Z] [debug] Stored state false
+[2026-03-27T09:48:15.365Z] [debug] State is undefined, skipping rehydration
+[2026-03-27T09:48:15.365Z] [debug] Rehydrated state is undefined, skipping migration
+[2026-03-27T09:48:15.366Z] [debug] Migrated state is undefined, skipping post-migration
+[2026-03-27T09:48:15.366Z] [debug] Initing store after persist
+[2026-03-27T09:48:15.366Z] [info] Change desktop update channel to stable
+[2026-03-27T09:48:15.366Z] [info] Update channel changed to stable
+[2026-03-27T09:48:15.366Z] [info] We found en for 'en-US'
+[2026-03-27T09:48:15.367Z] [info] We found en for 'en-US'
+[2026-03-27T09:48:15.367Z] [info] Using default en language for 'en-US'
+[2026-03-27T09:48:15.370Z] [debug] Analog SDK is not installed
+[2026-03-27T09:48:15.373Z] [debug] Rendering interface
+[2026-03-27T09:48:15.420Z] [debug] Rendering interface
+[2026-03-27T09:48:15.617Z] [error] Failed to fetch current version Error: Failed to fetch (localhost:50052)
+    at async file:///assets/index-7LuXO-mB.js:1:952513
+    at async a0I (file:///assets/index-7LuXO-mB.js:1:953127)
+[2026-03-27T09:48:15.618Z] [debug] Connected to background service successfully
+[2026-03-27T09:48:16.004Z] [info] Checking for update
+[2026-03-27T09:48:16.004Z] [info] Checking for updates
+[2026-03-27T09:48:16.005Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T09:48:16.006Z] [debug] [RenderApp] loaded:  true
+[2026-03-27T09:48:16.007Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T09:48:16.012Z] [info] Generated new staging user ID: c2975f16-9e5e-5f08-b17b-0aebe784d3b0
+[2026-03-27T09:48:16.061Z] [debug] Setting in focus to  true
+[2026-03-27T09:48:16.061Z] [debug] Searching for devices
+[2026-03-27T09:48:16.062Z] [debug] Giving permissions for device { deviceType: 'hid', origin: 'file://', device: { collections: [ { children: [], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 3, logicalMinimum: 1, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 65667, usageMinimum: 65665, wrap: false } ], reportId: 1 } ], outputReports: [], usage: 128, usagePage: 1 }, { children: [], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 674, logicalMinimum: 1, physicalMaximum: 0, physicalMinimum: 0, reportCount: 3, reportSize: 16, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 787106, usageMinimum: 786433, wrap: false } ], reportId: 2 } ], outputReports: [], usage: 1, usagePage: 12 }, { children: [ { children: [], collectionType: 0, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 5, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 589829, usageMinimum: 589825, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 3, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: false, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 127, logicalMinimum: -127, physicalMaximum: 0, physicalMinimum: 0, reportCount: 2, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ 65584, 65585 ], wrap: false } ], reportId: 3 } ], outputReports: [], usage: 1, usagePage: 1 } ], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 5, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 589829, usageMinimum: 589825, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 3, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: false, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 127, logicalMinimum: -127, physicalMaximum: 0, physicalMinimum: 0, reportCount: 2, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ 65584, 65585 ], wrap: false } ], reportId: 3 } ], outputReports: [], usage: 2, usagePage: 1 } ], name: 'Wooting Wooting 60HE v2', productId: 4930, serialNumber: 'A02B2544W05T06100S03H02487', vendorId: 12771 } }
+[2026-03-27T09:48:16.201Z] [debug] Determined device to have interface revision  V3
+[2026-03-27T09:48:16.201Z] [info] Found device  WOOTING_60HE_V2
+[2026-03-27T09:48:16.203Z] [debug] Ensuring there's a valid connection
+[2026-03-27T09:48:16.203Z] [debug] Queueing Command 0
+[2026-03-27T09:48:16.220Z] [info] Successfully pinged device
+[2026-03-27T09:48:16.220Z] [debug] Queueing Command 3
+[2026-03-27T09:48:16.232Z] [debug] Queueing Command 19
+[2026-03-27T09:48:16.246Z] [debug] Queueing Command 1
+[2026-03-27T09:48:16.261Z] [info] Device WOOTING_60HE_V2 found with serial A02B2544W05T06100S03H02487 (ID: 112487514425603) has version 2.13.0-beta.2
+[2026-03-27T09:48:16.261Z] [debug] Queueing Command 19
+[2026-03-27T09:48:16.275Z] [debug] Queueing Command 59
+[2026-03-27T09:48:16.287Z] [debug] Queueing Command 3
+[2026-03-27T09:48:16.298Z] [debug] Queueing Command 3
+[2026-03-27T09:48:16.310Z] [debug] Queueing Command 62
+[2026-03-27T09:48:16.333Z] [info] Determined profile count to be 3
+[2026-03-27T09:48:16.334Z] [debug] Queueing Command 72
+[2026-03-27T09:48:16.345Z] [debug] Profile save tracker value for 0 profile is: 191, we know it as undefined
+[2026-03-27T09:48:16.345Z] [debug] Queueing Command 72
+[2026-03-27T09:48:16.357Z] [debug] Profile save tracker value for 1 profile is: 191, we know it as undefined
+[2026-03-27T09:48:16.357Z] [debug] Queueing Command 72
+[2026-03-27T09:48:16.369Z] [debug] Profile save tracker value for 2 profile is: 19, we know it as undefined
+[2026-03-27T09:48:16.370Z] [debug] Index was invalid, so here's the new index { previous: { deviceProfile: 0, deviceId: 'demo' }, newIndex: { deviceProfile: 0, deviceId: '112487514425603' } }
+[2026-03-27T09:48:16.371Z] [debug] Queueing Command 19
+[2026-03-27T09:48:16.388Z] [debug] Queueing Command 81
+[2026-03-27T09:48:16.401Z] [debug] Queueing Command 3
+[2026-03-27T09:48:16.412Z] [debug] Queueing Command 3
+[2026-03-27T09:48:16.424Z] [debug] Queueing Command 19
+[2026-03-27T09:48:16.438Z] [debug] Queueing Command 79
+[2026-03-27T09:48:16.450Z] [debug] Queueing Command 79
+[2026-03-27T09:48:16.469Z] [debug] Queueing report 38
+[2026-03-27T09:48:16.470Z] [debug] Sending report of length 37 with size 62 and ID 2
+[2026-03-27T09:48:16.471Z] [debug] Queueing Command 80
+[2026-03-27T09:48:16.557Z] [info] Update for version 5.2.5 is not available (latest version: 5.2.5, downgrade is allowed).
+[2026-03-27T09:48:16.557Z] [info] Update not available { version: '5.2.5', files: [ { url: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', size: 151938089, blockMapSize: 160829 } ], path: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', releaseDate: '2026-03-03T15:09:03.305Z' }
+[2026-03-27T09:48:16.557Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T09:48:16.559Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T09:48:17.816Z] [debug] Queueing Command 11
+[2026-03-27T09:48:17.830Z] [debug] Queueing Command 19
+[2026-03-27T09:48:17.846Z] [debug] Queueing Command 51
+[2026-03-27T09:48:17.859Z] [debug] Loading Profile  0
+[2026-03-27T09:48:17.860Z] [debug] Loading Color profile  0
+[2026-03-27T09:48:17.860Z] [debug] Queueing Command 50
+[2026-03-27T09:48:17.873Z] [debug] Queueing Command 35
+[2026-03-27T09:48:17.885Z] [debug] Queueing Command 36
+[2026-03-27T09:48:17.902Z] [debug] Queueing Command 57
+[2026-03-27T09:48:17.913Z] [debug] Queueing Command 57
+[2026-03-27T09:48:17.925Z] [debug] Queueing Command 57
+[2026-03-27T09:48:17.938Z] [debug] Loading Keyboard profile  0
+[2026-03-27T09:48:17.938Z] [debug] Queueing Command 39
+[2026-03-27T09:48:17.951Z] [debug] Queueing Command 54
+[2026-03-27T09:48:17.963Z] [debug] Queueing Command 61
+[2026-03-27T09:48:17.975Z] [debug] Got per key rt profile { in: { groups: [ { keys: [ 131, 160 ], value: { oneofKind: 'config', config: { primarySensitivity: 22118 } } }, { keys: [ 66, 97, 98, 99 ], value: { oneofKind: 'enabled', enabled: true } } ] }, out: [ [ null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null ], [ false, false, false, false, false, false, false, false, false, false, false, false, false, false, null, null, null, null, null, null, null ], [ false, false, { sensitivity: 2867, strictActuationRange: false }, false, false, false, false, false, false, false, false, false, false, false, null, null, null, null, null, null, null ], [ false, { sensitivity: 2867, strictActuationRange: false }, { sensitivity: 2867, strictActuationRange: false }, { sensitivity: 2867, strictActuationRange: false }, false, false, false, false, false, false, false, false, null, false, null, null, null, null, null, null, null ], [ false, null, false, { sensitivity: 5734, strictActuationRange: true }, false, false, false, false, false, false, false, false, null, false, null, null, null, null, null, null, null ], [ { sensitivity: 5734, strictActuationRange: true }, false, false, null, false, null, false, null, false, null, false, false, false, false, null, null, null, null, null, null, null ] ] }
+[2026-03-27T09:48:17.976Z] [debug] Loading Gamepad profile  0
+[2026-03-27T09:48:17.976Z] [debug] Queueing Command 41
+[2026-03-27T09:48:17.988Z] [debug] Queueing Command 40
+[2026-03-27T09:48:18.000Z] [debug] Loading Remap profile  0
+[2026-03-27T09:48:18.000Z] [debug] Queueing Command 48
+[2026-03-27T09:48:18.012Z] [debug] Queueing Command 48
+[2026-03-27T09:48:18.023Z] [debug] Queueing Command 48
+[2026-03-27T09:48:18.036Z] [debug] Loading Actuation profile  0
+[2026-03-27T09:48:18.037Z] [debug] Queueing Command 49
+[2026-03-27T09:48:18.049Z] [debug] Loading AKCProfile 0
+[2026-03-27T09:48:18.049Z] [debug] Queueing Command 52
+[2026-03-27T09:48:18.061Z] [debug] Loading Profile Metadata  0
+[2026-03-27T09:48:18.061Z] [debug] Queueing Command 55
+[2026-03-27T09:48:18.062Z] [debug] Searching for devices
+[2026-03-27T09:48:18.072Z] [debug] Finished loading Profile  0
+[2026-03-27T09:48:18.073Z] [debug] Loading Profile  1
+[2026-03-27T09:48:18.073Z] [debug] Loading Color profile  1
+[2026-03-27T09:48:18.073Z] [debug] Queueing Command 50
+[2026-03-27T09:48:18.085Z] [debug] Queueing Command 35
+[2026-03-27T09:48:18.096Z] [debug] Queueing Command 36
+[2026-03-27T09:48:18.107Z] [debug] Queueing Command 57
+[2026-03-27T09:48:18.118Z] [debug] Queueing Command 57
+[2026-03-27T09:48:18.130Z] [debug] Queueing Command 57
+[2026-03-27T09:48:18.142Z] [debug] Loading Keyboard profile  1
+[2026-03-27T09:48:18.142Z] [debug] Queueing Command 39
+[2026-03-27T09:48:18.153Z] [debug] Queueing Command 54
+[2026-03-27T09:48:18.165Z] [debug] Queueing Command 61
+[2026-03-27T09:48:18.177Z] [debug] Got per key rt profile { in: { groups: [ { keys: [ 66, 97, 98, 99 ], value: { oneofKind: 'enabled', enabled: true } } ] }, out: [ [ null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null ], [ false, false, false, false, false, false, false, false, false, false, false, false, false, false, null, null, null, null, null, null, null ], [ false, false, { sensitivity: 1229, strictActuationRange: false }, false, false, false, false, false, false, false, false, false, false, false, null, null, null, null, null, null, null ], [ false, { sensitivity: 1229, strictActuationRange: false }, { sensitivity: 1229, strictActuationRange: false }, { sensitivity: 1229, strictActuationRange: false }, false, false, false, false, false, false, false, false, null, false, null, null, null, null, null, null, null ], [ false, null, false, false, false, false, false, false, false, false, false, false, null, false, null, null, null, null, null, null, null ], [ false, false, false, null, false, null, false, null, false, null, false, false, false, false, null, null, null, null, null, null, null ] ] }
+[2026-03-27T09:48:18.178Z] [debug] Loading Gamepad profile  1
+[2026-03-27T09:48:18.178Z] [debug] Queueing Command 41
+[2026-03-27T09:48:18.190Z] [debug] Queueing Command 40
+[2026-03-27T09:48:18.202Z] [debug] Loading Remap profile  1
+[2026-03-27T09:48:18.202Z] [debug] Queueing Command 48
+[2026-03-27T09:48:18.213Z] [debug] Queueing Command 48
+[2026-03-27T09:48:18.224Z] [debug] Queueing Command 48
+[2026-03-27T09:48:18.236Z] [debug] Loading Actuation profile  1
+[2026-03-27T09:48:18.237Z] [debug] Queueing Command 49
+[2026-03-27T09:48:18.249Z] [debug] Loading AKCProfile 1
+[2026-03-27T09:48:18.249Z] [debug] Queueing Command 52
+[2026-03-27T09:48:18.262Z] [debug] Loading Profile Metadata  1
+[2026-03-27T09:48:18.262Z] [debug] Queueing Command 55
+[2026-03-27T09:48:18.273Z] [debug] Finished loading Profile  1
+[2026-03-27T09:48:18.273Z] [debug] Loading Profile  2
+[2026-03-27T09:48:18.273Z] [debug] Loading Color profile  2
+[2026-03-27T09:48:18.273Z] [debug] Queueing Command 50
+[2026-03-27T09:48:18.285Z] [debug] Queueing Command 35
+[2026-03-27T09:48:18.296Z] [debug] Queueing Command 36
+[2026-03-27T09:48:18.309Z] [debug] Queueing Command 57
+[2026-03-27T09:48:18.320Z] [debug] Loading Keyboard profile  2
+[2026-03-27T09:48:18.320Z] [debug] Queueing Command 39
+[2026-03-27T09:48:18.331Z] [debug] Queueing Command 54
+[2026-03-27T09:48:18.343Z] [debug] Queueing Command 61
+[2026-03-27T09:48:18.354Z] [debug] Loading Gamepad profile  2
+[2026-03-27T09:48:18.354Z] [debug] Queueing Command 41
+[2026-03-27T09:48:18.366Z] [debug] Queueing Command 40
+[2026-03-27T09:48:18.378Z] [debug] Loading Remap profile  2
+[2026-03-27T09:48:18.378Z] [debug] Queueing Command 48
+[2026-03-27T09:48:18.390Z] [debug] Loading Actuation profile  2
+[2026-03-27T09:48:18.390Z] [debug] Queueing Command 49
+[2026-03-27T09:48:18.402Z] [debug] Loading AKCProfile 2
+[2026-03-27T09:48:18.403Z] [debug] Queueing Command 52
+[2026-03-27T09:48:18.415Z] [debug] Loading Profile Metadata  2
+[2026-03-27T09:48:18.415Z] [debug] Queueing Command 55
+[2026-03-27T09:48:18.426Z] [debug] Finished loading Profile  2
+[2026-03-27T09:48:18.427Z] [debug] Finalizing loading of Profile  0
+[2026-03-27T09:48:18.427Z] [debug] Finalizing loading of Profile  1
+[2026-03-27T09:48:18.427Z] [debug] Finalizing loading of Profile  2
+[2026-03-27T09:48:18.763Z] [debug] Firmware Update info result:  { latestFirmwareVersion: '2.12.5', updateRequired: false, title: '80HE TenZ Takeover', description: '- Added support for 80HE TenZ Takeover keyboards.' }
+[2026-03-27T09:48:19.434Z] [debug] Queueing Command 73
+[2026-03-27T09:48:20.065Z] [debug] Searching for devices
+[2026-03-27T09:48:20.433Z] [debug] Queueing Command 73
+[2026-03-27T09:48:21.430Z] [debug] Queueing Command 73
+[2026-03-27T09:48:22.066Z] [debug] Searching for devices
+[2026-03-27T09:48:22.428Z] [debug] Queueing Command 73
+[2026-03-27T09:48:23.428Z] [debug] Queueing Command 73
+[2026-03-27T09:48:24.061Z] [debug] Searching for devices
+[2026-03-27T10:01:35.053Z] [info] 5.2.5
+[2026-03-27T10:01:35.647Z] [error] Cannot set as default protocol client for wootwoot
+[2026-03-27T10:01:35.688Z] [error] Cannot set as default protocol client for web+wootwoot
+[2026-03-27T10:01:35.912Z] [debug] Navigated, listening to 'console-message'
+[2026-03-27T10:01:36.308Z] [warn] (electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-03-27T10:01:36.308Z] [debug] Initializing Electron integration
+[2026-03-27T10:01:36.308Z] [debug] WebContents wants to disable listening to 'console-message'
+[2026-03-27T10:01:36.308Z] [debug] In-browser logging applied
+[2026-03-27T10:01:36.308Z] [debug] Electron integration initialized
+[2026-03-27T10:01:36.309Z] [info] Environment integration initialized
+[2026-03-27T10:01:36.325Z] [debug] Not a v4 store
+[2026-03-27T10:01:36.328Z] [debug] Attempt Init
+[2026-03-27T10:01:36.329Z] [debug] Setting in focus to  false
+[2026-03-27T10:01:36.373Z] [debug] [RenderApp] loaded:  false
+[2026-03-27T10:01:36.374Z] [debug] [RenderApp] Complete
+[2026-03-27T10:01:36.378Z] [debug] Stored state true
+[2026-03-27T10:01:36.379Z] [debug] Full-store rehydration
+[2026-03-27T10:01:36.379Z] [debug] Store migration
+[2026-03-27T10:01:36.379Z] [debug] Profile re-migration
+[2026-03-27T10:01:36.379Z] [debug] Post-migration
+[2026-03-27T10:01:36.379Z] [debug] Initing store after persist
+[2026-03-27T10:01:36.381Z] [debug] Index was invalid, so here's the new index { previous: { deviceId: '', deviceProfile: 0 }, newIndex: { deviceProfile: 0, deviceId: '112487514425603' } }
+[2026-03-27T10:01:36.381Z] [info] Change desktop update channel to stable
+[2026-03-27T10:01:36.381Z] [info] Update channel changed to stable
+[2026-03-27T10:01:36.381Z] [info] We found en for 'en-US'
+[2026-03-27T10:01:36.381Z] [info] We found en for 'en-US'
+[2026-03-27T10:01:36.382Z] [info] Using default en language for 'en-US'
+[2026-03-27T10:01:36.384Z] [debug] Analog SDK is not installed
+[2026-03-27T10:01:36.388Z] [debug] Rendering interface
+[2026-03-27T10:01:36.440Z] [debug] Rendering interface
+[2026-03-27T10:01:36.695Z] [error] Failed to fetch current version Error: Failed to fetch (localhost:50052)
+    at async file:///assets/index-7LuXO-mB.js:1:952513
+    at async a0I (file:///assets/index-7LuXO-mB.js:1:953127)
+[2026-03-27T10:01:36.695Z] [debug] Connected to background service successfully
+[2026-03-27T10:01:37.044Z] [info] Checking for update
+[2026-03-27T10:01:37.045Z] [info] Checking for updates
+[2026-03-27T10:01:37.045Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T10:01:37.047Z] [debug] [RenderApp] loaded:  true
+[2026-03-27T10:01:37.047Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T10:01:37.054Z] [debug] Setting in focus to  true
+[2026-03-27T10:01:37.055Z] [debug] Searching for devices
+[2026-03-27T10:01:37.059Z] [debug] Giving permissions for device { deviceType: 'hid', origin: 'file://', device: { collections: [ { children: [], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 3, logicalMinimum: 1, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 65667, usageMinimum: 65665, wrap: false } ], reportId: 1 } ], outputReports: [], usage: 128, usagePage: 1 }, { children: [], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 674, logicalMinimum: 1, physicalMaximum: 0, physicalMinimum: 0, reportCount: 3, reportSize: 16, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 787106, usageMinimum: 786433, wrap: false } ], reportId: 2 } ], outputReports: [], usage: 1, usagePage: 12 }, { children: [ { children: [], collectionType: 0, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 5, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 589829, usageMinimum: 589825, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 3, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: false, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 127, logicalMinimum: -127, physicalMaximum: 0, physicalMinimum: 0, reportCount: 2, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ 65584, 65585 ], wrap: false } ], reportId: 3 } ], outputReports: [], usage: 1, usagePage: 1 } ], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 5, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 589829, usageMinimum: 589825, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 3, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: false, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 127, logicalMinimum: -127, physicalMaximum: 0, physicalMinimum: 0, reportCount: 2, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ 65584, 65585 ], wrap: false } ], reportId: 3 } ], outputReports: [], usage: 2, usagePage: 1 } ], name: 'Wooting Wooting 60HE v2', productId: 4930, serialNumber: 'A02B2544W05T06100S03H02487', vendorId: 12771 } }
+[2026-03-27T10:01:37.062Z] [debug] Setting in focus to  false
+[2026-03-27T10:01:37.062Z] [debug] Setting in focus to  true
+[2026-03-27T10:01:37.062Z] [debug] Searching for devices
+[2026-03-27T10:01:37.170Z] [error] Failed to create device  {} {}
+[2026-03-27T10:01:37.270Z] [debug] Determined device to have interface revision  V3
+[2026-03-27T10:01:37.270Z] [info] Found device  WOOTING_60HE_V2
+[2026-03-27T10:01:37.270Z] [debug] Ensuring there's a valid connection
+[2026-03-27T10:01:37.270Z] [debug] Queueing Command 0
+[2026-03-27T10:01:37.283Z] [info] Successfully pinged device
+[2026-03-27T10:01:37.283Z] [debug] Queueing Command 3
+[2026-03-27T10:01:37.295Z] [debug] Queueing Command 19
+[2026-03-27T10:01:37.310Z] [debug] Queueing Command 1
+[2026-03-27T10:01:37.324Z] [info] Device WOOTING_60HE_V2 found with serial A02B2544W05T06100S03H02487 (ID: 112487514425603) has version 2.13.0-beta.2
+[2026-03-27T10:01:37.325Z] [debug] Queueing Command 19
+[2026-03-27T10:01:37.339Z] [debug] Queueing Command 59
+[2026-03-27T10:01:37.350Z] [debug] Queueing Command 3
+[2026-03-27T10:01:37.362Z] [debug] Queueing Command 3
+[2026-03-27T10:01:37.373Z] [debug] Queueing Command 62
+[2026-03-27T10:01:37.385Z] [info] Determined profile count to be 3
+[2026-03-27T10:01:37.386Z] [debug] Queueing Command 72
+[2026-03-27T10:01:37.398Z] [debug] Profile save tracker value for 0 profile is: 191, we know it as 191
+[2026-03-27T10:01:37.399Z] [info] Profile hasn't changed, no need to load it { profileIndex: 0, trackerValue: 191 }
+[2026-03-27T10:01:37.399Z] [debug] Queueing Command 72
+[2026-03-27T10:01:37.410Z] [debug] Profile save tracker value for 1 profile is: 191, we know it as 191
+[2026-03-27T10:01:37.410Z] [info] Profile hasn't changed, no need to load it { profileIndex: 1, trackerValue: 191 }
+[2026-03-27T10:01:37.410Z] [debug] Queueing Command 72
+[2026-03-27T10:01:37.421Z] [debug] Profile save tracker value for 2 profile is: 19, we know it as 19
+[2026-03-27T10:01:37.422Z] [info] Profile hasn't changed, no need to load it { profileIndex: 2, trackerValue: 19 }
+[2026-03-27T10:01:37.422Z] [debug] Queueing Command 19
+[2026-03-27T10:01:37.436Z] [debug] Queueing Command 81
+[2026-03-27T10:01:37.448Z] [debug] Queueing Command 3
+[2026-03-27T10:01:37.459Z] [debug] Queueing Command 3
+[2026-03-27T10:01:37.470Z] [debug] Queueing Command 19
+[2026-03-27T10:01:37.485Z] [debug] Queueing Command 79
+[2026-03-27T10:01:37.497Z] [debug] Queueing Command 79
+[2026-03-27T10:01:37.521Z] [debug] Queueing Command 11
+[2026-03-27T10:01:37.535Z] [debug] Queueing Command 19
+[2026-03-27T10:01:37.545Z] [debug] Firmware Update info result:  { latestFirmwareVersion: '2.12.5', updateRequired: false, title: '80HE TenZ Takeover', description: '- Added support for 80HE TenZ Takeover keyboards.' }
+[2026-03-27T10:01:37.549Z] [debug] Queueing Command 51
+[2026-03-27T10:01:37.562Z] [debug] Finalizing loading of Profile  0
+[2026-03-27T10:01:37.562Z] [debug] Finalizing loading of Profile  1
+[2026-03-27T10:01:37.563Z] [debug] Finalizing loading of Profile  2
+[2026-03-27T10:01:37.570Z] [info] Update for version 5.2.5 is not available (latest version: 5.2.5, downgrade is allowed).
+[2026-03-27T10:01:37.570Z] [info] Update not available { version: '5.2.5', files: [ { url: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', size: 151938089, blockMapSize: 160829 } ], path: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', releaseDate: '2026-03-03T15:09:03.305Z' }
+[2026-03-27T10:01:37.570Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T10:01:37.575Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T10:01:38.563Z] [debug] Queueing Command 73
+[2026-03-27T10:01:39.062Z] [debug] Searching for devices
+[2026-03-27T10:01:39.565Z] [debug] Queueing Command 73
+[2026-03-27T10:01:40.564Z] [debug] Queueing Command 73
+[2026-03-27T10:01:41.072Z] [debug] Searching for devices
+[2026-03-27T10:17:12.830Z] [info] 5.2.5
+[2026-03-27T10:17:13.405Z] [error] Cannot set as default protocol client for wootwoot
+[2026-03-27T10:17:13.446Z] [error] Cannot set as default protocol client for web+wootwoot
+[2026-03-27T10:17:13.655Z] [debug] Navigated, listening to 'console-message'
+[2026-03-27T10:17:14.016Z] [warn] (electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-03-27T10:17:14.016Z] [debug] Initializing Electron integration
+[2026-03-27T10:17:14.017Z] [debug] WebContents wants to disable listening to 'console-message'
+[2026-03-27T10:17:14.017Z] [debug] In-browser logging applied
+[2026-03-27T10:17:14.017Z] [debug] Electron integration initialized
+[2026-03-27T10:17:14.017Z] [info] Environment integration initialized
+[2026-03-27T10:17:14.032Z] [debug] Not a v4 store
+[2026-03-27T10:17:14.035Z] [debug] Attempt Init
+[2026-03-27T10:17:14.035Z] [debug] Setting in focus to  false
+[2026-03-27T10:17:14.076Z] [debug] [RenderApp] loaded:  false
+[2026-03-27T10:17:14.077Z] [debug] [RenderApp] Complete
+[2026-03-27T10:17:14.080Z] [debug] Stored state true
+[2026-03-27T10:17:14.081Z] [debug] Full-store rehydration
+[2026-03-27T10:17:14.081Z] [debug] Store migration
+[2026-03-27T10:17:14.081Z] [debug] Profile re-migration
+[2026-03-27T10:17:14.081Z] [debug] Post-migration
+[2026-03-27T10:17:14.082Z] [debug] Initing store after persist
+[2026-03-27T10:17:14.083Z] [debug] Index was invalid, so here's the new index { previous: { deviceId: '', deviceProfile: 0 }, newIndex: { deviceProfile: 0, deviceId: '112487514425603' } }
+[2026-03-27T10:17:14.083Z] [info] Change desktop update channel to stable
+[2026-03-27T10:17:14.083Z] [info] Update channel changed to stable
+[2026-03-27T10:17:14.084Z] [info] We found en for 'en-US'
+[2026-03-27T10:17:14.084Z] [info] We found en for 'en-US'
+[2026-03-27T10:17:14.084Z] [info] Using default en language for 'en-US'
+[2026-03-27T10:17:14.086Z] [debug] Analog SDK is not installed
+[2026-03-27T10:17:14.088Z] [debug] Rendering interface
+[2026-03-27T10:17:14.131Z] [debug] Rendering interface
+[2026-03-27T10:17:14.339Z] [error] Failed to fetch current version Error: Failed to fetch (localhost:50052)
+    at async file:///assets/index-7LuXO-mB.js:1:952513
+    at async a0I (file:///assets/index-7LuXO-mB.js:1:953127)
+[2026-03-27T10:17:14.339Z] [debug] Connected to background service successfully
+[2026-03-27T10:17:14.819Z] [info] Checking for update
+[2026-03-27T10:17:14.819Z] [info] Checking for updates
+[2026-03-27T10:17:14.819Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T10:17:14.820Z] [debug] [RenderApp] loaded:  true
+[2026-03-27T10:17:14.821Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T10:17:14.872Z] [debug] Setting in focus to  true
+[2026-03-27T10:17:14.872Z] [debug] Searching for devices
+[2026-03-27T10:17:14.873Z] [debug] Giving permissions for device { deviceType: 'hid', origin: 'file://', device: { collections: [ { children: [], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 8, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -16777214 ], wrap: false } ], reportId: 0 } ], outputReports: [], usage: 1, usagePage: 65280 } ], name: 'Wooting Wooting 60HE v2', productId: 4930, serialNumber: 'A02B2544W05T06100S03H02487', vendorId: 12771 } }
+[2026-03-27T10:17:15.012Z] [debug] Determined device to have interface revision  V3
+[2026-03-27T10:17:15.012Z] [info] Found device  WOOTING_60HE_V2
+[2026-03-27T10:17:15.012Z] [debug] Ensuring there's a valid connection
+[2026-03-27T10:17:15.013Z] [debug] Queueing Command 0
+[2026-03-27T10:17:15.026Z] [info] Successfully pinged device
+[2026-03-27T10:17:15.026Z] [debug] Queueing Command 3
+[2026-03-27T10:17:15.037Z] [debug] Queueing Command 19
+[2026-03-27T10:17:15.053Z] [debug] Queueing Command 1
+[2026-03-27T10:17:15.067Z] [info] Device WOOTING_60HE_V2 found with serial A02B2544W05T06100S03H02487 (ID: 112487514425603) has version 2.13.0-beta.2
+[2026-03-27T10:17:15.067Z] [debug] Queueing Command 19
+[2026-03-27T10:17:15.080Z] [debug] Queueing Command 59
+[2026-03-27T10:17:15.092Z] [debug] Queueing Command 3
+[2026-03-27T10:17:15.104Z] [debug] Queueing Command 3
+[2026-03-27T10:17:15.115Z] [debug] Queueing Command 62
+[2026-03-27T10:17:15.127Z] [info] Determined profile count to be 3
+[2026-03-27T10:17:15.127Z] [debug] Queueing Command 72
+[2026-03-27T10:17:15.138Z] [debug] Profile save tracker value for 0 profile is: 191, we know it as 191
+[2026-03-27T10:17:15.138Z] [info] Profile hasn't changed, no need to load it { profileIndex: 0, trackerValue: 191 }
+[2026-03-27T10:17:15.138Z] [debug] Queueing Command 72
+[2026-03-27T10:17:15.150Z] [debug] Profile save tracker value for 1 profile is: 191, we know it as 191
+[2026-03-27T10:17:15.150Z] [info] Profile hasn't changed, no need to load it { profileIndex: 1, trackerValue: 191 }
+[2026-03-27T10:17:15.150Z] [debug] Queueing Command 72
+[2026-03-27T10:17:15.161Z] [debug] Profile save tracker value for 2 profile is: 19, we know it as 19
+[2026-03-27T10:17:15.161Z] [info] Profile hasn't changed, no need to load it { profileIndex: 2, trackerValue: 19 }
+[2026-03-27T10:17:15.162Z] [debug] Queueing Command 19
+[2026-03-27T10:17:15.176Z] [debug] Queueing Command 81
+[2026-03-27T10:17:15.187Z] [debug] Queueing Command 3
+[2026-03-27T10:17:15.198Z] [debug] Queueing Command 3
+[2026-03-27T10:17:15.210Z] [debug] Queueing Command 19
+[2026-03-27T10:17:15.224Z] [debug] Queueing Command 79
+[2026-03-27T10:17:15.236Z] [debug] Queueing Command 79
+[2026-03-27T10:17:15.256Z] [debug] Queueing Command 11
+[2026-03-27T10:17:15.270Z] [debug] Queueing Command 19
+[2026-03-27T10:17:15.281Z] [debug] Firmware Update info result:  { latestFirmwareVersion: '2.12.5', updateRequired: false, title: '80HE TenZ Takeover', description: '- Added support for 80HE TenZ Takeover keyboards.' }
+[2026-03-27T10:17:15.285Z] [debug] Queueing Command 51
+[2026-03-27T10:17:15.299Z] [debug] Finalizing loading of Profile  0
+[2026-03-27T10:17:15.300Z] [debug] Finalizing loading of Profile  1
+[2026-03-27T10:17:15.300Z] [debug] Finalizing loading of Profile  2
+[2026-03-27T10:17:15.367Z] [info] Update for version 5.2.5 is not available (latest version: 5.2.5, downgrade is allowed).
+[2026-03-27T10:17:15.368Z] [info] Update not available { version: '5.2.5', files: [ { url: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', size: 151938089, blockMapSize: 160829 } ], path: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', releaseDate: '2026-03-03T15:09:03.305Z' }
+[2026-03-27T10:17:15.368Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T10:17:15.368Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T10:17:16.307Z] [debug] Queueing Command 73
+[2026-03-27T10:17:16.873Z] [debug] Searching for devices
+[2026-03-27T10:17:17.308Z] [debug] Queueing Command 73
+[2026-03-27T10:17:18.307Z] [debug] Queueing Command 73
+[2026-03-27T10:17:18.932Z] [debug] Subscribe to analog
+[2026-03-27T10:17:19.095Z] [debug] Searching for devices
+[2026-03-27T10:17:19.134Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-27T10:17:19.161Z] [debug] Exiting live colours thread
+[2026-03-27T10:17:19.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:20.306Z] [debug] Queueing Command 73
+[2026-03-27T10:17:20.795Z] [debug] Unsubscribe from analog
+[2026-03-27T10:17:20.811Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-27T10:17:20.818Z] [debug] Exiting live colours thread
+[2026-03-27T10:17:20.873Z] [debug] Searching for devices
+[2026-03-27T10:17:21.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:22.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:22.872Z] [debug] Searching for devices
+[2026-03-27T10:17:23.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:24.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:24.873Z] [debug] Searching for devices
+[2026-03-27T10:17:25.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:26.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:26.873Z] [debug] Searching for devices
+[2026-03-27T10:17:27.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:28.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:28.617Z] [debug] Queueing Command 63
+[2026-03-27T10:17:28.873Z] [debug] Searching for devices
+[2026-03-27T10:17:29.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:29.312Z] [debug] We found the keyboard to be on index 1 which is different than 0. Updating...
+[2026-03-27T10:17:29.313Z] [debug] Queueing report 14
+[2026-03-27T10:17:29.313Z] [debug] Sending report of length 130 with size 254 and ID 3
+[2026-03-27T10:17:29.314Z] [debug] Queueing report 19
+[2026-03-27T10:17:29.314Z] [debug] Queueing report 18
+[2026-03-27T10:17:29.314Z] [debug] Queueing report 24
+[2026-03-27T10:17:29.314Z] [debug] Queueing report 26
+[2026-03-27T10:17:29.315Z] [debug] Queueing report 29
+[2026-03-27T10:17:29.340Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-27T10:17:29.340Z] [debug] Queueing report 15
+[2026-03-27T10:17:29.343Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:17:29.344Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:17:29.345Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T10:17:29.346Z] [debug] Sending report of length 18 with size 32 and ID 1
+[2026-03-27T10:17:29.347Z] [debug] Sending report of length 122 with size 254 and ID 3
+[2026-03-27T10:17:29.348Z] [debug] Queueing report 17
+[2026-03-27T10:17:29.349Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-27T10:17:29.349Z] [debug] Queueing report 22
+[2026-03-27T10:17:29.349Z] [debug] Sending report of length 21 with size 32 and ID 1
+[2026-03-27T10:17:30.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:30.874Z] [debug] Searching for devices
+[2026-03-27T10:17:31.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:31.923Z] [debug] Subscribe to analog
+[2026-03-27T10:17:32.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:32.885Z] [debug] Unsubscribe from analog
+[2026-03-27T10:17:32.891Z] [debug] Searching for devices
+[2026-03-27T10:17:33.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:34.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:34.874Z] [debug] Searching for devices
+[2026-03-27T10:17:35.303Z] [debug] Queueing Command 73
+[2026-03-27T10:17:36.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:36.874Z] [debug] Searching for devices
+[2026-03-27T10:17:37.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:38.216Z] [debug] Subscribe to analog
+[2026-03-27T10:17:38.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:38.873Z] [debug] Searching for devices
+[2026-03-27T10:17:39.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:40.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:40.488Z] [debug] Queueing Command 23
+[2026-03-27T10:17:40.491Z] [debug] Queueing report 14
+[2026-03-27T10:17:40.491Z] [debug] Queueing report 19
+[2026-03-27T10:17:40.491Z] [debug] Queueing report 18
+[2026-03-27T10:17:40.492Z] [debug] Queueing report 24
+[2026-03-27T10:17:40.492Z] [debug] Queueing report 26
+[2026-03-27T10:17:40.509Z] [debug] Unsubscribe from analog
+[2026-03-27T10:17:40.509Z] [debug] Subscribe to analog
+[2026-03-27T10:17:40.514Z] [debug] Queueing report 29
+[2026-03-27T10:17:40.555Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-27T10:17:40.590Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-27T10:17:40.590Z] [debug] Queueing report 15
+[2026-03-27T10:17:40.599Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:17:40.600Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:17:40.601Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T10:17:40.602Z] [debug] Sending report of length 32 with size 32 and ID 1
+[2026-03-27T10:17:40.603Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-27T10:17:40.603Z] [debug] Queueing report 17
+[2026-03-27T10:17:40.604Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-27T10:17:40.605Z] [debug] Queueing report 22
+[2026-03-27T10:17:40.605Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-27T10:17:40.873Z] [debug] Searching for devices
+[2026-03-27T10:17:41.303Z] [debug] Queueing Command 73
+[2026-03-27T10:17:41.616Z] [debug] Unsubscribe from analog
+[2026-03-27T10:17:41.617Z] [debug] Subscribe to analog
+[2026-03-27T10:17:41.622Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-27T10:17:41.623Z] [debug] Exiting live colours thread
+[2026-03-27T10:17:42.267Z] [debug] Unsubscribe from analog
+[2026-03-27T10:17:42.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:42.873Z] [debug] Searching for devices
+[2026-03-27T10:17:43.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:44.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:44.873Z] [debug] Searching for devices
+[2026-03-27T10:17:45.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:46.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:46.873Z] [debug] Searching for devices
+[2026-03-27T10:17:47.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:48.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:48.873Z] [debug] Searching for devices
+[2026-03-27T10:17:49.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:50.307Z] [debug] Queueing Command 73
+[2026-03-27T10:17:50.874Z] [debug] Searching for devices
+[2026-03-27T10:17:51.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:52.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:52.873Z] [debug] Searching for devices
+[2026-03-27T10:17:53.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:54.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:54.873Z] [debug] Searching for devices
+[2026-03-27T10:17:55.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:56.302Z] [debug] Queueing Command 73
+[2026-03-27T10:17:56.874Z] [debug] Searching for devices
+[2026-03-27T10:17:57.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:58.301Z] [debug] Queueing Command 73
+[2026-03-27T10:17:58.873Z] [debug] Searching for devices
+[2026-03-27T10:17:59.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:00.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:00.362Z] [debug] Queueing report 29
+[2026-03-27T10:18:00.363Z] [debug] Sending report of length 24 with size 32 and ID 1
+[2026-03-27T10:18:00.371Z] [debug] Queueing report 17
+[2026-03-27T10:18:00.371Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-27T10:18:00.874Z] [debug] Searching for devices
+[2026-03-27T10:18:01.192Z] [debug] Queueing report 29
+[2026-03-27T10:18:01.192Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:18:01.201Z] [debug] Queueing report 17
+[2026-03-27T10:18:01.202Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-27T10:18:01.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:02.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:02.872Z] [debug] Searching for devices
+[2026-03-27T10:18:03.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:03.974Z] [debug] Subscribe to analog
+[2026-03-27T10:18:04.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:04.873Z] [debug] Searching for devices
+[2026-03-27T10:18:05.146Z] [debug] Unsubscribe from analog
+[2026-03-27T10:18:05.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:06.308Z] [debug] Queueing Command 73
+[2026-03-27T10:18:06.880Z] [debug] Searching for devices
+[2026-03-27T10:18:07.305Z] [debug] Queueing Command 73
+[2026-03-27T10:18:08.303Z] [debug] Queueing Command 73
+[2026-03-27T10:18:08.873Z] [debug] Searching for devices
+[2026-03-27T10:18:09.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:10.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:10.873Z] [debug] Searching for devices
+[2026-03-27T10:18:11.308Z] [debug] Queueing Command 73
+[2026-03-27T10:18:12.304Z] [debug] Queueing Command 73
+[2026-03-27T10:18:12.872Z] [debug] Searching for devices
+[2026-03-27T10:18:13.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:14.305Z] [debug] Queueing Command 73
+[2026-03-27T10:18:14.874Z] [debug] Searching for devices
+[2026-03-27T10:18:15.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:16.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:16.872Z] [debug] Searching for devices
+[2026-03-27T10:18:17.306Z] [debug] Queueing Command 73
+[2026-03-27T10:18:17.888Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-27T10:18:17.896Z] [debug] Exiting live colours thread
+[2026-03-27T10:18:18.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:18.873Z] [debug] Searching for devices
+[2026-03-27T10:18:19.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:20.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:20.873Z] [debug] Searching for devices
+[2026-03-27T10:18:21.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:22.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:22.873Z] [debug] Searching for devices
+[2026-03-27T10:18:23.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:24.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:24.873Z] [debug] Searching for devices
+[2026-03-27T10:18:25.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:26.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:26.874Z] [debug] Searching for devices
+[2026-03-27T10:18:27.303Z] [debug] Queueing Command 73
+[2026-03-27T10:18:28.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:28.873Z] [debug] Searching for devices
+[2026-03-27T10:18:29.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:30.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:30.874Z] [debug] Searching for devices
+[2026-03-27T10:18:31.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:32.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:32.874Z] [debug] Searching for devices
+[2026-03-27T10:18:33.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:34.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:34.874Z] [debug] Searching for devices
+[2026-03-27T10:18:35.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:36.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:36.874Z] [debug] Searching for devices
+[2026-03-27T10:18:37.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:38.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:38.873Z] [debug] Searching for devices
+[2026-03-27T10:18:39.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:40.303Z] [debug] Queueing Command 73
+[2026-03-27T10:18:40.874Z] [debug] Searching for devices
+[2026-03-27T10:18:41.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:42.048Z] [info] SAVING PROFILE 0 START
+[2026-03-27T10:18:42.048Z] [debug] Queueing report 7
+[2026-03-27T10:18:42.048Z] [debug] Sending report of length 10 with size 32 and ID 1
+[2026-03-27T10:18:42.100Z] [debug] Queueing report 22
+[2026-03-27T10:18:42.100Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-27T10:18:42.102Z] [debug] Queueing report 14
+[2026-03-27T10:18:42.102Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-27T10:18:42.104Z] [debug] Queueing report 15
+[2026-03-27T10:18:42.104Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-27T10:18:42.105Z] [debug] Queueing Command 8
+[2026-03-27T10:18:42.207Z] [debug] Queueing report 27
+[2026-03-27T10:18:42.207Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:18:42.210Z] [debug] Queueing report 27
+[2026-03-27T10:18:42.210Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:18:42.219Z] [debug] Queueing report 27
+[2026-03-27T10:18:42.219Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:18:42.283Z] [debug] Queueing report 27
+[2026-03-27T10:18:42.283Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:18:42.293Z] [debug] Queueing report 29
+[2026-03-27T10:18:42.293Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:18:42.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:42.302Z] [debug] Queueing report 17
+[2026-03-27T10:18:42.321Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-27T10:18:42.322Z] [debug] Queueing report 19
+[2026-03-27T10:18:42.322Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-27T10:18:42.331Z] [debug] Queueing report 18
+[2026-03-27T10:18:42.331Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:18:42.342Z] [debug] Queueing report 20
+[2026-03-27T10:18:42.342Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-27T10:18:42.351Z] [debug] Queueing report 20
+[2026-03-27T10:18:42.351Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-27T10:18:42.361Z] [debug] Queueing report 20
+[2026-03-27T10:18:42.361Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-27T10:18:42.371Z] [debug] Queueing report 20
+[2026-03-27T10:18:42.371Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-27T10:18:42.382Z] [debug] Queueing report 21
+[2026-03-27T10:18:42.382Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:18:42.392Z] [debug] Queueing report 24
+[2026-03-27T10:18:42.392Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:18:42.402Z] [debug] Queueing Command 53
+[2026-03-27T10:18:42.434Z] [debug] Queueing report 26
+[2026-03-27T10:18:42.434Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T10:18:42.435Z] [info] SAVING PROFILE 0 END
+[2026-03-27T10:18:42.435Z] [debug] Queueing Command 72
+[2026-03-27T10:18:42.460Z] [debug] Profile save tracker value for profile  0 210
+[2026-03-27T10:18:42.461Z] [debug] Queueing report 26
+[2026-03-27T10:18:42.461Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T10:18:42.461Z] [debug] Queueing report 23
+[2026-03-27T10:18:42.492Z] [debug] Sending report of length 14 with size 32 and ID 1
+[2026-03-27T10:18:42.873Z] [debug] Searching for devices
+[2026-03-27T10:18:43.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:44.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:44.874Z] [debug] Searching for devices
+[2026-03-27T10:18:45.303Z] [debug] Queueing Command 73
+[2026-03-27T10:18:46.303Z] [debug] Queueing Command 73
+[2026-03-27T10:18:46.874Z] [debug] Searching for devices
+[2026-03-27T10:18:47.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:48.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:48.874Z] [debug] Searching for devices
+[2026-03-27T10:18:49.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:50.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:50.874Z] [debug] Searching for devices
+[2026-03-27T10:18:51.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:52.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:52.874Z] [debug] Searching for devices
+[2026-03-27T10:18:53.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:54.303Z] [debug] Queueing Command 73
+[2026-03-27T10:18:54.873Z] [debug] Searching for devices
+[2026-03-27T10:18:55.301Z] [debug] Queueing Command 73
+[2026-03-27T10:18:56.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:56.874Z] [debug] Searching for devices
+[2026-03-27T10:18:57.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:58.302Z] [debug] Queueing Command 73
+[2026-03-27T10:18:58.874Z] [debug] Searching for devices
+[2026-03-27T10:18:59.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:00.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:00.873Z] [debug] Searching for devices
+[2026-03-27T10:19:01.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:02.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:02.874Z] [debug] Searching for devices
+[2026-03-27T10:19:03.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:04.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:04.873Z] [debug] Searching for devices
+[2026-03-27T10:19:05.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:06.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:06.873Z] [debug] Searching for devices
+[2026-03-27T10:19:07.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:08.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:08.874Z] [debug] Searching for devices
+[2026-03-27T10:19:09.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:10.303Z] [debug] Queueing Command 73
+[2026-03-27T10:19:10.874Z] [debug] Searching for devices
+[2026-03-27T10:19:11.303Z] [debug] Queueing Command 73
+[2026-03-27T10:19:12.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:12.873Z] [debug] Searching for devices
+[2026-03-27T10:19:13.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:14.303Z] [debug] Queueing Command 73
+[2026-03-27T10:19:14.873Z] [debug] Searching for devices
+[2026-03-27T10:19:15.303Z] [debug] Queueing Command 73
+[2026-03-27T10:19:16.303Z] [debug] Queueing Command 73
+[2026-03-27T10:19:16.872Z] [debug] Searching for devices
+[2026-03-27T10:19:17.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:18.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:18.873Z] [debug] Searching for devices
+[2026-03-27T10:19:19.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:20.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:20.873Z] [debug] Searching for devices
+[2026-03-27T10:19:21.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:22.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:22.874Z] [debug] Searching for devices
+[2026-03-27T10:19:23.114Z] [debug] Quick bind finish using event: { isTrusted: true }
+[2026-03-27T10:19:23.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:24.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:24.874Z] [debug] Searching for devices
+[2026-03-27T10:19:25.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:26.303Z] [debug] Queueing Command 73
+[2026-03-27T10:19:26.872Z] [debug] Searching for devices
+[2026-03-27T10:19:27.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:28.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:28.873Z] [debug] Searching for devices
+[2026-03-27T10:19:29.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:30.327Z] [debug] Queueing Command 73
+[2026-03-27T10:19:30.878Z] [debug] Searching for devices
+[2026-03-27T10:19:31.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:32.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:32.873Z] [debug] Searching for devices
+[2026-03-27T10:19:33.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:34.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:34.873Z] [debug] Searching for devices
+[2026-03-27T10:19:35.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:36.303Z] [debug] Queueing Command 73
+[2026-03-27T10:19:36.874Z] [debug] Searching for devices
+[2026-03-27T10:19:37.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:38.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:38.874Z] [debug] Searching for devices
+[2026-03-27T10:19:39.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:40.139Z] [info] SAVING PROFILE 0 START
+[2026-03-27T10:19:40.139Z] [debug] Queueing report 7
+[2026-03-27T10:19:40.139Z] [debug] Sending report of length 10 with size 32 and ID 1
+[2026-03-27T10:19:40.185Z] [debug] Queueing report 22
+[2026-03-27T10:19:40.185Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-27T10:19:40.186Z] [debug] Queueing report 14
+[2026-03-27T10:19:40.187Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-27T10:19:40.188Z] [debug] Queueing report 15
+[2026-03-27T10:19:40.188Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-27T10:19:40.191Z] [debug] Queueing Command 8
+[2026-03-27T10:19:40.273Z] [debug] Queueing report 27
+[2026-03-27T10:19:40.273Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:19:40.275Z] [debug] Queueing report 27
+[2026-03-27T10:19:40.275Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:19:40.286Z] [debug] Queueing report 27
+[2026-03-27T10:19:40.286Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:19:40.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:40.349Z] [debug] Queueing report 27
+[2026-03-27T10:19:40.364Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:19:40.367Z] [debug] Queueing report 29
+[2026-03-27T10:19:40.367Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:19:40.377Z] [debug] Queueing report 17
+[2026-03-27T10:19:40.377Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-27T10:19:40.399Z] [debug] Queueing report 19
+[2026-03-27T10:19:40.399Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-27T10:19:40.409Z] [debug] Queueing report 18
+[2026-03-27T10:19:40.410Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:19:40.421Z] [debug] Queueing report 20
+[2026-03-27T10:19:40.421Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-27T10:19:40.432Z] [debug] Queueing report 20
+[2026-03-27T10:19:40.432Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-27T10:19:40.444Z] [debug] Queueing report 20
+[2026-03-27T10:19:40.444Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-27T10:19:40.455Z] [debug] Queueing report 20
+[2026-03-27T10:19:40.455Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-27T10:19:40.467Z] [debug] Queueing report 21
+[2026-03-27T10:19:40.467Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:19:40.479Z] [debug] Queueing report 24
+[2026-03-27T10:19:40.479Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:19:40.491Z] [debug] Queueing Command 53
+[2026-03-27T10:19:40.523Z] [debug] Queueing report 26
+[2026-03-27T10:19:40.523Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T10:19:40.524Z] [info] SAVING PROFILE 0 END
+[2026-03-27T10:19:40.525Z] [debug] Queueing Command 72
+[2026-03-27T10:19:40.681Z] [debug] Profile save tracker value for profile  0 229
+[2026-03-27T10:19:40.682Z] [debug] Queueing report 26
+[2026-03-27T10:19:40.682Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T10:19:40.682Z] [debug] Queueing report 23
+[2026-03-27T10:19:40.712Z] [debug] Sending report of length 14 with size 32 and ID 1
+[2026-03-27T10:19:40.873Z] [debug] Searching for devices
+[2026-03-27T10:19:41.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:42.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:42.873Z] [debug] Searching for devices
+[2026-03-27T10:19:43.301Z] [debug] Queueing Command 73
+[2026-03-27T10:19:44.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:44.874Z] [debug] Searching for devices
+[2026-03-27T10:19:45.303Z] [debug] Queueing Command 73
+[2026-03-27T10:19:46.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:46.873Z] [debug] Searching for devices
+[2026-03-27T10:19:47.302Z] [debug] Queueing Command 73
+[2026-03-27T10:19:47.580Z] [debug] Setting in focus to  false
+[2026-03-27T10:21:06.511Z] [debug] Setting in focus to  true
+[2026-03-27T10:21:07.513Z] [debug] Queueing Command 73
+[2026-03-27T10:21:08.511Z] [debug] Searching for devices
+[2026-03-27T10:21:08.512Z] [debug] Queueing Command 73
+[2026-03-27T10:21:09.512Z] [debug] Queueing Command 73
+[2026-03-27T10:21:10.512Z] [debug] Searching for devices
+[2026-03-27T10:21:10.512Z] [debug] Queueing Command 73
+[2026-03-27T10:21:11.513Z] [debug] Queueing Command 73
+[2026-03-27T10:21:12.511Z] [debug] Searching for devices
+[2026-03-27T10:21:12.511Z] [debug] Queueing Command 73
+[2026-03-27T10:21:13.512Z] [debug] Queueing Command 73
+[2026-03-27T10:21:14.512Z] [debug] Searching for devices
+[2026-03-27T10:21:14.513Z] [debug] Queueing Command 73
+[2026-03-27T10:21:15.513Z] [debug] Queueing Command 73
+[2026-03-27T10:21:16.511Z] [debug] Searching for devices
+[2026-03-27T10:21:16.512Z] [debug] Queueing Command 73
+[2026-03-27T10:21:17.512Z] [debug] Queueing Command 73
+[2026-03-27T10:21:18.511Z] [debug] Searching for devices
+[2026-03-27T10:21:18.511Z] [debug] Queueing Command 73
+[2026-03-27T10:21:19.513Z] [debug] Queueing Command 73
+[2026-03-27T10:21:20.512Z] [debug] Searching for devices
+[2026-03-27T10:21:20.513Z] [debug] Queueing Command 73
+[2026-03-27T10:21:20.994Z] [debug] Setting in focus to  false
+[2026-03-27T10:21:28.058Z] [debug] Setting in focus to  true
+[2026-03-27T10:21:29.060Z] [debug] Queueing Command 73
+[2026-03-27T10:21:30.059Z] [debug] Searching for devices
+[2026-03-27T10:21:30.060Z] [debug] Queueing Command 73
+[2026-03-27T10:21:31.060Z] [debug] Queueing Command 73
+[2026-03-27T10:21:32.059Z] [debug] Searching for devices
+[2026-03-27T10:21:32.060Z] [debug] Queueing Command 73
+[2026-03-27T10:21:33.059Z] [debug] Queueing Command 73
+[2026-03-27T10:21:34.059Z] [debug] Searching for devices
+[2026-03-27T10:21:34.061Z] [debug] Queueing Command 73
+[2026-03-27T10:21:35.059Z] [debug] Queueing Command 73
+[2026-03-27T10:21:36.058Z] [debug] Searching for devices
+[2026-03-27T10:21:36.059Z] [debug] Queueing Command 73
+[2026-03-27T10:21:37.059Z] [debug] Queueing Command 73
+[2026-03-27T10:21:38.058Z] [debug] Searching for devices
+[2026-03-27T10:21:38.061Z] [debug] Queueing Command 73
+[2026-03-27T10:21:39.059Z] [debug] Queueing Command 73
+[2026-03-27T10:21:40.060Z] [debug] Searching for devices
+[2026-03-27T10:21:40.060Z] [debug] Queueing Command 73
+[2026-03-27T10:21:41.059Z] [debug] Queueing Command 73
+[2026-03-27T10:21:42.059Z] [debug] Searching for devices
+[2026-03-27T10:21:42.060Z] [debug] Queueing Command 73
+[2026-03-27T10:21:42.832Z] [debug] Setting in focus to  false
+[2026-03-27T10:22:26.035Z] [debug] Setting in focus to  true
+[2026-03-27T10:22:27.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:28.035Z] [debug] Searching for devices
+[2026-03-27T10:22:28.035Z] [debug] Queueing Command 73
+[2026-03-27T10:22:29.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:30.036Z] [debug] Searching for devices
+[2026-03-27T10:22:30.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:31.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:32.036Z] [debug] Searching for devices
+[2026-03-27T10:22:32.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:33.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:34.036Z] [debug] Searching for devices
+[2026-03-27T10:22:34.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:35.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:36.036Z] [debug] Searching for devices
+[2026-03-27T10:22:36.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:37.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:38.035Z] [debug] Searching for devices
+[2026-03-27T10:22:38.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:39.048Z] [debug] Queueing Command 73
+[2026-03-27T10:22:40.035Z] [debug] Searching for devices
+[2026-03-27T10:22:40.038Z] [debug] Queueing Command 73
+[2026-03-27T10:22:40.689Z] [debug] Quick bind finish using event: { isTrusted: true }
+[2026-03-27T10:22:41.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:42.036Z] [debug] Searching for devices
+[2026-03-27T10:22:42.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:43.040Z] [debug] Queueing Command 73
+[2026-03-27T10:22:44.037Z] [debug] Searching for devices
+[2026-03-27T10:22:44.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:45.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:46.036Z] [debug] Searching for devices
+[2026-03-27T10:22:46.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:47.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:48.035Z] [debug] Searching for devices
+[2026-03-27T10:22:48.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:49.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:50.035Z] [debug] Searching for devices
+[2026-03-27T10:22:50.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:51.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:52.036Z] [debug] Searching for devices
+[2026-03-27T10:22:52.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:53.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:54.036Z] [debug] Searching for devices
+[2026-03-27T10:22:54.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:55.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:56.035Z] [debug] Searching for devices
+[2026-03-27T10:22:56.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:57.036Z] [debug] Queueing Command 73
+[2026-03-27T10:22:58.035Z] [debug] Searching for devices
+[2026-03-27T10:22:58.037Z] [debug] Queueing Command 73
+[2026-03-27T10:22:59.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:00.036Z] [debug] Searching for devices
+[2026-03-27T10:23:00.037Z] [debug] Queueing Command 73
+[2026-03-27T10:23:01.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:02.036Z] [debug] Searching for devices
+[2026-03-27T10:23:02.037Z] [debug] Queueing Command 73
+[2026-03-27T10:23:03.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:04.035Z] [debug] Searching for devices
+[2026-03-27T10:23:04.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:05.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:06.036Z] [debug] Searching for devices
+[2026-03-27T10:23:06.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:07.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:08.035Z] [debug] Searching for devices
+[2026-03-27T10:23:08.035Z] [debug] Queueing Command 73
+[2026-03-27T10:23:09.037Z] [debug] Queueing Command 73
+[2026-03-27T10:23:10.035Z] [debug] Searching for devices
+[2026-03-27T10:23:10.040Z] [debug] Queueing Command 73
+[2026-03-27T10:23:10.247Z] [info] SAVING PROFILE 0 START
+[2026-03-27T10:23:10.247Z] [debug] Queueing report 7
+[2026-03-27T10:23:10.247Z] [debug] Sending report of length 10 with size 32 and ID 1
+[2026-03-27T10:23:10.293Z] [debug] Queueing report 22
+[2026-03-27T10:23:10.293Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-27T10:23:10.294Z] [debug] Queueing report 14
+[2026-03-27T10:23:10.294Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-27T10:23:10.295Z] [debug] Queueing report 15
+[2026-03-27T10:23:10.296Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-27T10:23:10.297Z] [debug] Queueing Command 8
+[2026-03-27T10:23:10.368Z] [debug] Queueing report 27
+[2026-03-27T10:23:10.368Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:23:10.370Z] [debug] Queueing report 27
+[2026-03-27T10:23:10.370Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:23:10.377Z] [debug] Queueing report 27
+[2026-03-27T10:23:10.377Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:23:10.437Z] [debug] Queueing report 27
+[2026-03-27T10:23:10.437Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T10:23:10.444Z] [debug] Queueing report 29
+[2026-03-27T10:23:10.444Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:23:10.449Z] [debug] Queueing report 17
+[2026-03-27T10:23:10.450Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-27T10:23:10.462Z] [debug] Queueing report 19
+[2026-03-27T10:23:10.462Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-27T10:23:10.467Z] [debug] Queueing report 18
+[2026-03-27T10:23:10.468Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:23:10.474Z] [debug] Queueing report 20
+[2026-03-27T10:23:10.475Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-27T10:23:10.481Z] [debug] Queueing report 20
+[2026-03-27T10:23:10.481Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-27T10:23:10.488Z] [debug] Queueing report 20
+[2026-03-27T10:23:10.489Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-27T10:23:10.498Z] [debug] Queueing report 20
+[2026-03-27T10:23:10.499Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-27T10:23:10.503Z] [debug] Queueing report 21
+[2026-03-27T10:23:10.503Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:23:10.509Z] [debug] Queueing report 24
+[2026-03-27T10:23:10.509Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T10:23:10.516Z] [debug] Queueing Command 53
+[2026-03-27T10:23:10.538Z] [debug] Queueing report 26
+[2026-03-27T10:23:10.538Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T10:23:10.539Z] [info] SAVING PROFILE 0 END
+[2026-03-27T10:23:10.540Z] [debug] Queueing Command 72
+[2026-03-27T10:23:10.554Z] [debug] Profile save tracker value for profile  0 248
+[2026-03-27T10:23:10.555Z] [debug] Queueing report 26
+[2026-03-27T10:23:10.555Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T10:23:10.555Z] [debug] Queueing report 23
+[2026-03-27T10:23:10.584Z] [debug] Sending report of length 14 with size 32 and ID 1
+[2026-03-27T10:23:11.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:12.036Z] [debug] Searching for devices
+[2026-03-27T10:23:12.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:13.036Z] [debug] Queueing Command 73
+[2026-03-27T10:23:13.375Z] [debug] Setting in focus to  false
+[2026-03-27T17:58:38.646Z] [info] 5.2.5
+[2026-03-27T17:58:39.226Z] [error] Cannot set as default protocol client for wootwoot
+[2026-03-27T17:58:39.265Z] [error] Cannot set as default protocol client for web+wootwoot
+[2026-03-27T17:58:39.481Z] [debug] Navigated, listening to 'console-message'
+[2026-03-27T17:58:39.850Z] [warn] (electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-03-27T17:58:39.851Z] [debug] Initializing Electron integration
+[2026-03-27T17:58:39.851Z] [debug] WebContents wants to disable listening to 'console-message'
+[2026-03-27T17:58:39.851Z] [debug] In-browser logging applied
+[2026-03-27T17:58:39.851Z] [debug] Electron integration initialized
+[2026-03-27T17:58:39.851Z] [info] Environment integration initialized
+[2026-03-27T17:58:39.866Z] [debug] Not a v4 store
+[2026-03-27T17:58:39.869Z] [debug] Attempt Init
+[2026-03-27T17:58:39.870Z] [debug] Setting in focus to  false
+[2026-03-27T17:58:39.913Z] [debug] [RenderApp] loaded:  false
+[2026-03-27T17:58:39.914Z] [debug] [RenderApp] Complete
+[2026-03-27T17:58:39.917Z] [debug] Stored state true
+[2026-03-27T17:58:39.917Z] [debug] Full-store rehydration
+[2026-03-27T17:58:39.917Z] [debug] Store migration
+[2026-03-27T17:58:39.917Z] [debug] Profile re-migration
+[2026-03-27T17:58:39.918Z] [debug] Post-migration
+[2026-03-27T17:58:39.918Z] [debug] Initing store after persist
+[2026-03-27T17:58:39.920Z] [debug] Index was invalid, so here's the new index { previous: { deviceId: '', deviceProfile: 0 }, newIndex: { deviceProfile: 0, deviceId: '112487514425603' } }
+[2026-03-27T17:58:39.920Z] [info] Change desktop update channel to stable
+[2026-03-27T17:58:39.920Z] [info] Update channel changed to stable
+[2026-03-27T17:58:39.920Z] [info] We found en for 'en-US'
+[2026-03-27T17:58:39.920Z] [info] We found en for 'en-US'
+[2026-03-27T17:58:39.921Z] [info] Using default en language for 'en-US'
+[2026-03-27T17:58:39.921Z] [debug] Analog SDK is not installed
+[2026-03-27T17:58:39.924Z] [debug] Rendering interface
+[2026-03-27T17:58:39.968Z] [debug] Rendering interface
+[2026-03-27T17:58:40.231Z] [error] Failed to fetch current version Error: Failed to fetch (localhost:50052)
+    at async file:///assets/index-7LuXO-mB.js:1:952513
+    at async a0I (file:///assets/index-7LuXO-mB.js:1:953127)
+[2026-03-27T17:58:40.231Z] [debug] Connected to background service successfully
+[2026-03-27T17:58:40.659Z] [info] Checking for update
+[2026-03-27T17:58:40.659Z] [info] Checking for updates
+[2026-03-27T17:58:40.660Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T17:58:40.661Z] [debug] [RenderApp] loaded:  true
+[2026-03-27T17:58:40.701Z] [debug] Setting in focus to  true
+[2026-03-27T17:58:40.701Z] [debug] Searching for devices
+[2026-03-27T17:58:40.704Z] [debug] Giving permissions for device { deviceType: 'hid', origin: 'file://', device: { collections: [ { children: [], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 8, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458983, usageMinimum: 458976, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 46, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458801, usageMinimum: 458756, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 2, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 105, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458907, usageMinimum: 458803, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 7, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 8, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458916, usageMinimum: 458909, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 46, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458973, usageMinimum: 458928, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 2, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false } ], reportId: 0 } ], outputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 5, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 524293, usageMinimum: 524289, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 3, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false } ], reportId: 0 } ], usage: 6, usagePage: 1 } ], name: 'Wooting Wooting 60HE v2', productId: 4930, serialNumber: 'A02B2544W05T06100S03H02487', vendorId: 12771 } }
+[2026-03-27T17:58:40.753Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T17:58:40.921Z] [debug] Determined device to have interface revision  V3
+[2026-03-27T17:58:40.921Z] [info] Found device  WOOTING_60HE_V2
+[2026-03-27T17:58:40.921Z] [debug] Ensuring there's a valid connection
+[2026-03-27T17:58:40.923Z] [debug] Queueing Command 0
+[2026-03-27T17:58:40.935Z] [info] Successfully pinged device
+[2026-03-27T17:58:40.935Z] [debug] Queueing Command 3
+[2026-03-27T17:58:40.947Z] [debug] Queueing Command 19
+[2026-03-27T17:58:40.961Z] [debug] Queueing Command 1
+[2026-03-27T17:58:40.975Z] [info] Device WOOTING_60HE_V2 found with serial A02B2544W05T06100S03H02487 (ID: 112487514425603) has version 2.13.0-beta.2
+[2026-03-27T17:58:40.975Z] [debug] Queueing Command 19
+[2026-03-27T17:58:40.987Z] [debug] Queueing Command 59
+[2026-03-27T17:58:40.999Z] [debug] Queueing Command 3
+[2026-03-27T17:58:41.010Z] [debug] Queueing Command 3
+[2026-03-27T17:58:41.022Z] [debug] Queueing Command 62
+[2026-03-27T17:58:41.034Z] [info] Determined profile count to be 2
+[2026-03-27T17:58:41.034Z] [debug] Queueing Command 72
+[2026-03-27T17:58:41.045Z] [debug] Profile save tracker value for 0 profile is: 248, we know it as 248
+[2026-03-27T17:58:41.045Z] [info] Profile hasn't changed, no need to load it { profileIndex: 0, trackerValue: 248 }
+[2026-03-27T17:58:41.045Z] [debug] Queueing Command 72
+[2026-03-27T17:58:41.057Z] [debug] Profile save tracker value for 1 profile is: 191, we know it as 191
+[2026-03-27T17:58:41.057Z] [info] Profile hasn't changed, no need to load it { profileIndex: 1, trackerValue: 191 }
+[2026-03-27T17:58:41.063Z] [debug] Queueing Command 19
+[2026-03-27T17:58:41.112Z] [debug] Queueing Command 81
+[2026-03-27T17:58:41.124Z] [debug] Queueing Command 3
+[2026-03-27T17:58:41.135Z] [debug] Queueing Command 3
+[2026-03-27T17:58:41.147Z] [debug] Queueing Command 19
+[2026-03-27T17:58:41.162Z] [debug] Queueing Command 79
+[2026-03-27T17:58:41.176Z] [debug] Queueing Command 79
+[2026-03-27T17:58:41.198Z] [debug] Queueing Command 11
+[2026-03-27T17:58:41.199Z] [info] Rendering NavContent while device is loading
+[2026-03-27T17:58:41.206Z] [info] Update for version 5.2.5 is not available (latest version: 5.2.5, downgrade is allowed).
+[2026-03-27T17:58:41.207Z] [info] Update not available { version: '5.2.5', files: [ { url: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', size: 151938089, blockMapSize: 160829 } ], path: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', releaseDate: '2026-03-03T15:09:03.305Z' }
+[2026-03-27T17:58:41.207Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T17:58:41.251Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T17:58:41.257Z] [debug] Queueing Command 19
+[2026-03-27T17:58:41.268Z] [debug] Queueing Command 51
+[2026-03-27T17:58:41.280Z] [debug] Finalizing loading of Profile  0
+[2026-03-27T17:58:41.280Z] [debug] Finalizing loading of Profile  1
+[2026-03-27T17:58:41.312Z] [debug] Subscribe to analog
+[2026-03-27T17:58:42.082Z] [debug] Firmware Update info result:  { latestFirmwareVersion: '2.12.5', updateRequired: false, title: '80HE TenZ Takeover', description: '- Added support for 80HE TenZ Takeover keyboards.' }
+[2026-03-27T17:58:42.290Z] [debug] Queueing Command 73
+[2026-03-27T17:58:42.705Z] [debug] Searching for devices
+[2026-03-27T17:58:43.285Z] [debug] Queueing Command 73
+[2026-03-27T17:58:44.029Z] [debug] Setting in focus to  false
+[2026-03-27T18:00:16.687Z] [debug] Setting in focus to  true
+[2026-03-27T18:00:20.877Z] [info] 5.2.5
+[2026-03-27T18:00:21.435Z] [error] Cannot set as default protocol client for wootwoot
+[2026-03-27T18:00:21.477Z] [error] Cannot set as default protocol client for web+wootwoot
+[2026-03-27T18:00:21.676Z] [debug] Navigated, listening to 'console-message'
+[2026-03-27T18:00:22.037Z] [warn] (electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-03-27T18:00:22.038Z] [debug] Initializing Electron integration
+[2026-03-27T18:00:22.038Z] [debug] WebContents wants to disable listening to 'console-message'
+[2026-03-27T18:00:22.038Z] [debug] In-browser logging applied
+[2026-03-27T18:00:22.038Z] [debug] Electron integration initialized
+[2026-03-27T18:00:22.038Z] [info] Environment integration initialized
+[2026-03-27T18:00:22.054Z] [debug] Not a v4 store
+[2026-03-27T18:00:22.056Z] [debug] Attempt Init
+[2026-03-27T18:00:22.057Z] [debug] Setting in focus to  false
+[2026-03-27T18:00:22.099Z] [debug] [RenderApp] loaded:  false
+[2026-03-27T18:00:22.100Z] [debug] [RenderApp] Complete
+[2026-03-27T18:00:22.103Z] [debug] Stored state true
+[2026-03-27T18:00:22.103Z] [debug] Full-store rehydration
+[2026-03-27T18:00:22.104Z] [debug] Store migration
+[2026-03-27T18:00:22.104Z] [debug] Profile re-migration
+[2026-03-27T18:00:22.104Z] [debug] Post-migration
+[2026-03-27T18:00:22.105Z] [debug] Initing store after persist
+[2026-03-27T18:00:22.106Z] [debug] Index was invalid, so here's the new index { previous: { deviceId: '', deviceProfile: 0 }, newIndex: { deviceProfile: 0, deviceId: '112487514425603' } }
+[2026-03-27T18:00:22.106Z] [info] Change desktop update channel to stable
+[2026-03-27T18:00:22.106Z] [info] Update channel changed to stable
+[2026-03-27T18:00:22.107Z] [info] We found en for 'en-US'
+[2026-03-27T18:00:22.107Z] [info] We found en for 'en-US'
+[2026-03-27T18:00:22.107Z] [info] Using default en language for 'en-US'
+[2026-03-27T18:00:22.109Z] [debug] Analog SDK is not installed
+[2026-03-27T18:00:22.111Z] [debug] Rendering interface
+[2026-03-27T18:00:22.158Z] [debug] Rendering interface
+[2026-03-27T18:00:22.410Z] [error] Failed to fetch current version Error: Failed to fetch (localhost:50052)
+    at async file:///assets/index-7LuXO-mB.js:1:952513
+    at async a0I (file:///assets/index-7LuXO-mB.js:1:953127)
+[2026-03-27T18:00:22.410Z] [debug] Connected to background service successfully
+[2026-03-27T18:00:22.859Z] [info] Checking for update
+[2026-03-27T18:00:22.859Z] [info] Checking for updates
+[2026-03-27T18:00:22.859Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T18:00:22.894Z] [debug] Setting in focus to  true
+[2026-03-27T18:00:22.895Z] [debug] Searching for devices
+[2026-03-27T18:00:22.896Z] [debug] Giving permissions for device { deviceType: 'hid', origin: 'file://', device: { collections: [ { children: [], collectionType: 1, featureReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 7, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206640 ], wrap: false } ], reportId: 1 } ], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 2046, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206594 ], wrap: false } ], reportId: 6 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1022, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206604 ], wrap: false } ], reportId: 5 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 510, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206614 ], wrap: false } ], reportId: 4 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 254, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206624 ], wrap: false } ], reportId: 3 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 62, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206634 ], wrap: false } ], reportId: 2 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 32, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206644 ], wrap: false } ], reportId: 1 } ], outputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 2046, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206592 ], wrap: false } ], reportId: 6 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1022, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206602 ], wrap: false } ], reportId: 5 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 510, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206612 ], wrap: false } ], reportId: 4 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 254, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206622 ], wrap: false } ], reportId: 3 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 62, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206632 ], wrap: false } ], reportId: 2 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 32, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206642 ], wrap: false } ], reportId: 1 } ], usage: 1, usagePage: 65365 } ], name: 'Wooting Wooting 60HE v2', productId: 4930, serialNumber: 'A02B2544W05T06100S03H02487', vendorId: 12771 } }
+[2026-03-27T18:00:22.974Z] [debug] [RenderApp] loaded:  true
+[2026-03-27T18:00:22.988Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-27T18:00:23.120Z] [debug] Determined device to have interface revision  V3
+[2026-03-27T18:00:23.120Z] [info] Found device  WOOTING_60HE_V2
+[2026-03-27T18:00:23.120Z] [debug] Ensuring there's a valid connection
+[2026-03-27T18:00:23.120Z] [debug] Queueing Command 0
+[2026-03-27T18:00:23.134Z] [info] Successfully pinged device
+[2026-03-27T18:00:23.134Z] [debug] Queueing Command 3
+[2026-03-27T18:00:23.145Z] [debug] Queueing Command 19
+[2026-03-27T18:00:23.160Z] [debug] Queueing Command 1
+[2026-03-27T18:00:23.174Z] [info] Device WOOTING_60HE_V2 found with serial A02B2544W05T06100S03H02487 (ID: 112487514425603) has version 2.13.0-beta.2
+[2026-03-27T18:00:23.174Z] [debug] Queueing Command 19
+[2026-03-27T18:00:23.186Z] [debug] Queueing Command 59
+[2026-03-27T18:00:23.197Z] [debug] Queueing Command 3
+[2026-03-27T18:00:23.209Z] [debug] Queueing Command 3
+[2026-03-27T18:00:23.220Z] [debug] Queueing Command 62
+[2026-03-27T18:00:23.231Z] [info] Determined profile count to be 2
+[2026-03-27T18:00:23.231Z] [debug] Queueing Command 72
+[2026-03-27T18:00:23.243Z] [debug] Profile save tracker value for 0 profile is: 248, we know it as 248
+[2026-03-27T18:00:23.243Z] [info] Profile hasn't changed, no need to load it { profileIndex: 0, trackerValue: 248 }
+[2026-03-27T18:00:23.243Z] [debug] Queueing Command 72
+[2026-03-27T18:00:23.254Z] [debug] Profile save tracker value for 1 profile is: 191, we know it as 191
+[2026-03-27T18:00:23.255Z] [info] Profile hasn't changed, no need to load it { profileIndex: 1, trackerValue: 191 }
+[2026-03-27T18:00:23.261Z] [debug] Queueing Command 19
+[2026-03-27T18:00:23.307Z] [debug] Queueing Command 81
+[2026-03-27T18:00:23.318Z] [debug] Queueing Command 3
+[2026-03-27T18:00:23.329Z] [debug] Queueing Command 3
+[2026-03-27T18:00:23.340Z] [debug] Queueing Command 19
+[2026-03-27T18:00:23.354Z] [debug] Queueing Command 79
+[2026-03-27T18:00:23.365Z] [debug] Queueing Command 79
+[2026-03-27T18:00:23.389Z] [debug] Queueing Command 11
+[2026-03-27T18:00:23.390Z] [info] Rendering NavContent while device is loading
+[2026-03-27T18:00:23.444Z] [debug] Firmware Update info result:  { latestFirmwareVersion: '2.12.5', updateRequired: false, title: '80HE TenZ Takeover', description: '- Added support for 80HE TenZ Takeover keyboards.' }
+[2026-03-27T18:00:23.446Z] [debug] Queueing Command 19
+[2026-03-27T18:00:23.458Z] [debug] Queueing Command 51
+[2026-03-27T18:00:23.470Z] [debug] Finalizing loading of Profile  0
+[2026-03-27T18:00:23.470Z] [debug] Finalizing loading of Profile  1
+[2026-03-27T18:00:23.502Z] [debug] Subscribe to analog
+[2026-03-27T18:00:23.513Z] [info] Update for version 5.2.5 is not available (latest version: 5.2.5, downgrade is allowed).
+[2026-03-27T18:00:23.513Z] [info] Update not available { version: '5.2.5', files: [ { url: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', size: 151938089, blockMapSize: 160829 } ], path: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', releaseDate: '2026-03-03T15:09:03.305Z' }
+[2026-03-27T18:00:23.513Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T18:00:23.529Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-27T18:00:24.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:24.895Z] [debug] Searching for devices
+[2026-03-27T18:00:25.477Z] [debug] Queueing Command 73
+[2026-03-27T18:00:26.185Z] [debug] Unsubscribe from analog
+[2026-03-27T18:00:26.200Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-27T18:00:26.205Z] [debug] Exiting live colours thread
+[2026-03-27T18:00:26.471Z] [debug] Queueing Command 73
+[2026-03-27T18:00:26.894Z] [debug] Searching for devices
+[2026-03-27T18:00:27.471Z] [debug] Queueing Command 73
+[2026-03-27T18:00:27.632Z] [debug] Subscribe to analog
+[2026-03-27T18:00:28.471Z] [debug] Queueing Command 73
+[2026-03-27T18:00:28.814Z] [debug] Unsubscribe from analog
+[2026-03-27T18:00:28.893Z] [debug] Searching for devices
+[2026-03-27T18:00:29.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:30.476Z] [debug] Queueing Command 73
+[2026-03-27T18:00:30.893Z] [debug] Searching for devices
+[2026-03-27T18:00:31.265Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-27T18:00:31.271Z] [debug] Exiting live colours thread
+[2026-03-27T18:00:31.471Z] [debug] Queueing Command 73
+[2026-03-27T18:00:32.476Z] [debug] Queueing Command 73
+[2026-03-27T18:00:32.893Z] [debug] Searching for devices
+[2026-03-27T18:00:33.473Z] [debug] Queueing Command 73
+[2026-03-27T18:00:34.471Z] [debug] Queueing Command 73
+[2026-03-27T18:00:34.893Z] [debug] Searching for devices
+[2026-03-27T18:00:35.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:36.471Z] [debug] Queueing Command 73
+[2026-03-27T18:00:36.893Z] [debug] Searching for devices
+[2026-03-27T18:00:37.471Z] [debug] Queueing Command 73
+[2026-03-27T18:00:38.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:38.894Z] [debug] Searching for devices
+[2026-03-27T18:00:39.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:40.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:40.893Z] [debug] Searching for devices
+[2026-03-27T18:00:41.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:42.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:42.895Z] [debug] Searching for devices
+[2026-03-27T18:00:43.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:44.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:44.893Z] [debug] Searching for devices
+[2026-03-27T18:00:45.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:46.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:46.895Z] [debug] Searching for devices
+[2026-03-27T18:00:47.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:48.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:48.893Z] [debug] Searching for devices
+[2026-03-27T18:00:49.473Z] [debug] Queueing Command 73
+[2026-03-27T18:00:50.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:50.894Z] [debug] Searching for devices
+[2026-03-27T18:00:51.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:52.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:52.893Z] [debug] Searching for devices
+[2026-03-27T18:00:53.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:54.471Z] [debug] Queueing Command 73
+[2026-03-27T18:00:54.894Z] [debug] Searching for devices
+[2026-03-27T18:00:55.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:56.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:56.893Z] [debug] Searching for devices
+[2026-03-27T18:00:57.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:58.472Z] [debug] Queueing Command 73
+[2026-03-27T18:00:58.893Z] [debug] Searching for devices
+[2026-03-27T18:00:59.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:00.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:00.893Z] [debug] Searching for devices
+[2026-03-27T18:01:01.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:02.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:02.894Z] [debug] Searching for devices
+[2026-03-27T18:01:03.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:04.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:04.893Z] [debug] Searching for devices
+[2026-03-27T18:01:05.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:06.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:06.894Z] [debug] Searching for devices
+[2026-03-27T18:01:07.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:08.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:08.893Z] [debug] Searching for devices
+[2026-03-27T18:01:09.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:10.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:10.894Z] [debug] Searching for devices
+[2026-03-27T18:01:11.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:12.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:12.893Z] [debug] Searching for devices
+[2026-03-27T18:01:13.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:14.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:14.894Z] [debug] Searching for devices
+[2026-03-27T18:01:15.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:16.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:16.893Z] [debug] Searching for devices
+[2026-03-27T18:01:17.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:18.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:18.893Z] [debug] Searching for devices
+[2026-03-27T18:01:19.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:20.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:20.893Z] [debug] Searching for devices
+[2026-03-27T18:01:21.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:22.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:22.894Z] [debug] Searching for devices
+[2026-03-27T18:01:23.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:24.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:24.903Z] [debug] Searching for devices
+[2026-03-27T18:01:25.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:26.475Z] [debug] Queueing Command 73
+[2026-03-27T18:01:26.893Z] [debug] Searching for devices
+[2026-03-27T18:01:27.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:28.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:28.893Z] [debug] Searching for devices
+[2026-03-27T18:01:29.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:30.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:30.900Z] [debug] Searching for devices
+[2026-03-27T18:01:31.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:32.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:32.894Z] [debug] Searching for devices
+[2026-03-27T18:01:33.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:34.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:34.894Z] [debug] Searching for devices
+[2026-03-27T18:01:35.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:36.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:36.893Z] [debug] Searching for devices
+[2026-03-27T18:01:37.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:38.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:38.893Z] [debug] Searching for devices
+[2026-03-27T18:01:39.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:40.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:40.893Z] [debug] Searching for devices
+[2026-03-27T18:01:41.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:42.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:42.894Z] [debug] Searching for devices
+[2026-03-27T18:01:43.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:44.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:44.893Z] [debug] Searching for devices
+[2026-03-27T18:01:45.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:46.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:46.893Z] [debug] Searching for devices
+[2026-03-27T18:01:47.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:48.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:48.893Z] [debug] Searching for devices
+[2026-03-27T18:01:49.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:50.487Z] [debug] Queueing Command 73
+[2026-03-27T18:01:50.893Z] [debug] Searching for devices
+[2026-03-27T18:01:51.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:52.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:52.901Z] [debug] Searching for devices
+[2026-03-27T18:01:53.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:54.474Z] [debug] Queueing Command 73
+[2026-03-27T18:01:54.897Z] [debug] Searching for devices
+[2026-03-27T18:01:55.471Z] [debug] Queueing Command 73
+[2026-03-27T18:01:56.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:56.894Z] [debug] Searching for devices
+[2026-03-27T18:01:57.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:58.472Z] [debug] Queueing Command 73
+[2026-03-27T18:01:58.894Z] [debug] Searching for devices
+[2026-03-27T18:01:59.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:00.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:00.893Z] [debug] Searching for devices
+[2026-03-27T18:02:01.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:02.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:02.894Z] [debug] Searching for devices
+[2026-03-27T18:02:03.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:04.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:04.893Z] [debug] Searching for devices
+[2026-03-27T18:02:05.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:06.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:06.894Z] [debug] Searching for devices
+[2026-03-27T18:02:07.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:08.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:08.893Z] [debug] Searching for devices
+[2026-03-27T18:02:09.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:10.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:10.894Z] [debug] Searching for devices
+[2026-03-27T18:02:11.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:12.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:12.893Z] [debug] Searching for devices
+[2026-03-27T18:02:13.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:14.473Z] [debug] Queueing Command 73
+[2026-03-27T18:02:14.894Z] [debug] Searching for devices
+[2026-03-27T18:02:15.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:16.473Z] [debug] Queueing Command 73
+[2026-03-27T18:02:16.893Z] [debug] Searching for devices
+[2026-03-27T18:02:17.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:18.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:18.894Z] [debug] Searching for devices
+[2026-03-27T18:02:19.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:20.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:20.893Z] [debug] Searching for devices
+[2026-03-27T18:02:21.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:22.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:22.894Z] [debug] Searching for devices
+[2026-03-27T18:02:23.473Z] [debug] Queueing Command 73
+[2026-03-27T18:02:24.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:24.894Z] [debug] Searching for devices
+[2026-03-27T18:02:25.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:26.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:26.893Z] [debug] Searching for devices
+[2026-03-27T18:02:27.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:28.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:28.893Z] [debug] Searching for devices
+[2026-03-27T18:02:29.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:30.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:30.893Z] [debug] Searching for devices
+[2026-03-27T18:02:31.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:32.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:32.893Z] [debug] Searching for devices
+[2026-03-27T18:02:33.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:34.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:34.893Z] [debug] Searching for devices
+[2026-03-27T18:02:35.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:36.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:36.893Z] [debug] Searching for devices
+[2026-03-27T18:02:37.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:38.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:38.893Z] [debug] Searching for devices
+[2026-03-27T18:02:39.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:40.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:40.894Z] [debug] Searching for devices
+[2026-03-27T18:02:41.473Z] [debug] Queueing Command 73
+[2026-03-27T18:02:42.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:42.893Z] [debug] Searching for devices
+[2026-03-27T18:02:43.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:44.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:44.893Z] [debug] Searching for devices
+[2026-03-27T18:02:45.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:46.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:46.893Z] [debug] Searching for devices
+[2026-03-27T18:02:47.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:48.473Z] [debug] Queueing Command 73
+[2026-03-27T18:02:48.893Z] [debug] Searching for devices
+[2026-03-27T18:02:49.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:50.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:50.894Z] [debug] Searching for devices
+[2026-03-27T18:02:51.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:52.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:52.893Z] [debug] Searching for devices
+[2026-03-27T18:02:53.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:54.472Z] [debug] Queueing Command 73
+[2026-03-27T18:02:54.893Z] [debug] Searching for devices
+[2026-03-27T18:02:55.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:56.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:56.893Z] [debug] Searching for devices
+[2026-03-27T18:02:57.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:58.471Z] [debug] Queueing Command 73
+[2026-03-27T18:02:58.894Z] [debug] Searching for devices
+[2026-03-27T18:02:59.472Z] [debug] Queueing Command 73
+[2026-03-27T18:03:00.472Z] [debug] Queueing Command 73
+[2026-03-27T18:03:00.893Z] [debug] Searching for devices
+[2026-03-27T18:03:01.472Z] [debug] Queueing Command 73
+[2026-03-27T18:03:02.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:02.893Z] [debug] Searching for devices
+[2026-03-27T18:03:03.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:04.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:04.893Z] [debug] Searching for devices
+[2026-03-27T18:03:05.472Z] [debug] Queueing Command 73
+[2026-03-27T18:03:06.472Z] [debug] Queueing Command 73
+[2026-03-27T18:03:06.893Z] [debug] Searching for devices
+[2026-03-27T18:03:07.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:08.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:08.893Z] [debug] Searching for devices
+[2026-03-27T18:03:09.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:10.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:10.894Z] [debug] Searching for devices
+[2026-03-27T18:03:11.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:12.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:12.893Z] [debug] Searching for devices
+[2026-03-27T18:03:13.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:14.472Z] [debug] Queueing Command 73
+[2026-03-27T18:03:14.893Z] [debug] Searching for devices
+[2026-03-27T18:03:15.472Z] [debug] Queueing Command 73
+[2026-03-27T18:03:16.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:16.893Z] [debug] Searching for devices
+[2026-03-27T18:03:17.471Z] [debug] Queueing Command 73
+[2026-03-27T18:03:17.881Z] [debug] Setting in focus to  false
+[2026-03-27T18:03:22.788Z] [debug] Setting in focus to  true
+[2026-03-27T18:03:23.791Z] [debug] Queueing Command 73
+[2026-03-27T18:03:24.789Z] [debug] Searching for devices
+[2026-03-27T18:03:24.796Z] [debug] Queueing Command 73
+[2026-03-27T18:03:25.791Z] [debug] Queueing Command 73
+[2026-03-27T18:03:25.944Z] [debug] Setting in focus to  false
+[2026-03-27T18:03:28.850Z] [debug] Setting in focus to  true
+[2026-03-27T18:03:29.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:30.850Z] [debug] Searching for devices
+[2026-03-27T18:03:30.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:31.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:32.850Z] [debug] Searching for devices
+[2026-03-27T18:03:32.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:33.851Z] [debug] Queueing Command 73
+[2026-03-27T18:03:34.850Z] [debug] Searching for devices
+[2026-03-27T18:03:34.853Z] [debug] Queueing Command 73
+[2026-03-27T18:03:35.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:36.851Z] [debug] Searching for devices
+[2026-03-27T18:03:36.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:37.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:38.850Z] [debug] Searching for devices
+[2026-03-27T18:03:38.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:39.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:40.853Z] [debug] Searching for devices
+[2026-03-27T18:03:40.853Z] [debug] Queueing Command 73
+[2026-03-27T18:03:41.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:42.851Z] [debug] Searching for devices
+[2026-03-27T18:03:42.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:43.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:44.850Z] [debug] Searching for devices
+[2026-03-27T18:03:44.851Z] [debug] Queueing Command 73
+[2026-03-27T18:03:45.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:46.851Z] [debug] Searching for devices
+[2026-03-27T18:03:46.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:47.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:48.850Z] [debug] Searching for devices
+[2026-03-27T18:03:48.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:49.851Z] [debug] Queueing Command 73
+[2026-03-27T18:03:50.850Z] [debug] Searching for devices
+[2026-03-27T18:03:50.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:51.851Z] [debug] Queueing Command 73
+[2026-03-27T18:03:52.850Z] [debug] Searching for devices
+[2026-03-27T18:03:52.853Z] [debug] Queueing Command 73
+[2026-03-27T18:03:53.851Z] [debug] Queueing Command 73
+[2026-03-27T18:03:54.851Z] [debug] Searching for devices
+[2026-03-27T18:03:54.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:55.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:56.851Z] [debug] Searching for devices
+[2026-03-27T18:03:56.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:57.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:58.851Z] [debug] Searching for devices
+[2026-03-27T18:03:58.852Z] [debug] Queueing Command 73
+[2026-03-27T18:03:59.851Z] [debug] Queueing Command 73
+[2026-03-27T18:04:00.854Z] [debug] Searching for devices
+[2026-03-27T18:04:00.855Z] [debug] Queueing Command 73
+[2026-03-27T18:04:01.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:02.851Z] [debug] Searching for devices
+[2026-03-27T18:04:02.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:03.851Z] [debug] Queueing Command 73
+[2026-03-27T18:04:04.850Z] [debug] Searching for devices
+[2026-03-27T18:04:04.853Z] [debug] Queueing Command 73
+[2026-03-27T18:04:05.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:06.850Z] [debug] Searching for devices
+[2026-03-27T18:04:06.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:07.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:08.852Z] [debug] Searching for devices
+[2026-03-27T18:04:08.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:09.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:10.851Z] [debug] Searching for devices
+[2026-03-27T18:04:10.851Z] [debug] Queueing Command 73
+[2026-03-27T18:04:11.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:12.850Z] [debug] Searching for devices
+[2026-03-27T18:04:12.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:13.851Z] [debug] Queueing Command 73
+[2026-03-27T18:04:14.851Z] [debug] Searching for devices
+[2026-03-27T18:04:14.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:15.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:16.851Z] [debug] Searching for devices
+[2026-03-27T18:04:16.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:17.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:18.850Z] [debug] Searching for devices
+[2026-03-27T18:04:18.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:19.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:20.851Z] [debug] Searching for devices
+[2026-03-27T18:04:20.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:21.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:22.851Z] [debug] Searching for devices
+[2026-03-27T18:04:22.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:23.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:24.851Z] [debug] Searching for devices
+[2026-03-27T18:04:24.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:25.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:26.851Z] [debug] Searching for devices
+[2026-03-27T18:04:26.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:27.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:28.851Z] [debug] Searching for devices
+[2026-03-27T18:04:28.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:29.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:30.855Z] [debug] Searching for devices
+[2026-03-27T18:04:30.855Z] [debug] Queueing Command 73
+[2026-03-27T18:04:31.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:32.851Z] [debug] Searching for devices
+[2026-03-27T18:04:32.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:33.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:34.851Z] [debug] Searching for devices
+[2026-03-27T18:04:34.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:35.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:36.852Z] [debug] Searching for devices
+[2026-03-27T18:04:36.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:37.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:38.851Z] [debug] Searching for devices
+[2026-03-27T18:04:38.851Z] [debug] Queueing Command 73
+[2026-03-27T18:04:39.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:40.850Z] [debug] Searching for devices
+[2026-03-27T18:04:40.854Z] [debug] Queueing Command 73
+[2026-03-27T18:04:41.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:42.851Z] [debug] Searching for devices
+[2026-03-27T18:04:42.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:43.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:44.852Z] [debug] Searching for devices
+[2026-03-27T18:04:44.857Z] [debug] Queueing Command 73
+[2026-03-27T18:04:45.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:46.851Z] [debug] Searching for devices
+[2026-03-27T18:04:46.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:47.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:48.851Z] [debug] Searching for devices
+[2026-03-27T18:04:48.851Z] [debug] Queueing Command 73
+[2026-03-27T18:04:49.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:50.851Z] [debug] Searching for devices
+[2026-03-27T18:04:50.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:51.851Z] [debug] Queueing Command 73
+[2026-03-27T18:04:52.851Z] [debug] Searching for devices
+[2026-03-27T18:04:52.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:53.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:54.851Z] [debug] Searching for devices
+[2026-03-27T18:04:54.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:55.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:56.851Z] [debug] Searching for devices
+[2026-03-27T18:04:56.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:57.853Z] [debug] Queueing Command 73
+[2026-03-27T18:04:58.851Z] [debug] Searching for devices
+[2026-03-27T18:04:58.852Z] [debug] Queueing Command 73
+[2026-03-27T18:04:59.853Z] [debug] Queueing Command 73
+[2026-03-27T18:05:00.851Z] [debug] Searching for devices
+[2026-03-27T18:05:00.852Z] [debug] Queueing Command 73
+[2026-03-27T18:05:01.852Z] [debug] Queueing Command 73
+[2026-03-27T18:05:02.851Z] [debug] Searching for devices
+[2026-03-27T18:05:02.852Z] [debug] Queueing Command 73
+[2026-03-27T18:05:03.600Z] [info] SAVING PROFILE 0 START
+[2026-03-27T18:05:03.600Z] [debug] Queueing report 7
+[2026-03-27T18:05:03.600Z] [debug] Sending report of length 10 with size 32 and ID 1
+[2026-03-27T18:05:03.640Z] [debug] Queueing report 22
+[2026-03-27T18:05:03.640Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-27T18:05:03.640Z] [debug] Queueing report 14
+[2026-03-27T18:05:03.641Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-27T18:05:03.642Z] [debug] Queueing report 15
+[2026-03-27T18:05:03.642Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-27T18:05:03.643Z] [debug] Queueing Command 8
+[2026-03-27T18:05:03.724Z] [debug] Queueing report 27
+[2026-03-27T18:05:03.725Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T18:05:03.728Z] [debug] Queueing report 27
+[2026-03-27T18:05:03.728Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T18:05:03.736Z] [debug] Queueing report 27
+[2026-03-27T18:05:03.736Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T18:05:03.797Z] [debug] Queueing report 27
+[2026-03-27T18:05:03.797Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-27T18:05:03.806Z] [debug] Queueing report 29
+[2026-03-27T18:05:03.806Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T18:05:03.813Z] [debug] Queueing report 17
+[2026-03-27T18:05:03.813Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-27T18:05:03.828Z] [debug] Queueing report 19
+[2026-03-27T18:05:03.829Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-27T18:05:03.837Z] [debug] Queueing report 18
+[2026-03-27T18:05:03.837Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T18:05:03.845Z] [debug] Queueing report 20
+[2026-03-27T18:05:03.845Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-27T18:05:03.851Z] [debug] Queueing Command 73
+[2026-03-27T18:05:03.854Z] [debug] Queueing report 20
+[2026-03-27T18:05:03.868Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-27T18:05:03.869Z] [debug] Queueing report 20
+[2026-03-27T18:05:03.869Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-27T18:05:03.878Z] [debug] Queueing report 20
+[2026-03-27T18:05:03.878Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-27T18:05:03.887Z] [debug] Queueing report 21
+[2026-03-27T18:05:03.887Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T18:05:03.896Z] [debug] Queueing report 24
+[2026-03-27T18:05:03.896Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-27T18:05:03.905Z] [debug] Queueing Command 53
+[2026-03-27T18:05:03.927Z] [debug] Queueing report 26
+[2026-03-27T18:05:03.927Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T18:05:03.928Z] [info] SAVING PROFILE 0 END
+[2026-03-27T18:05:03.928Z] [debug] Queueing Command 72
+[2026-03-27T18:05:03.943Z] [debug] Profile save tracker value for profile  0 268
+[2026-03-27T18:05:03.944Z] [debug] Queueing report 26
+[2026-03-27T18:05:03.945Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-27T18:05:03.945Z] [debug] Queueing report 23
+[2026-03-27T18:05:03.964Z] [debug] Sending report of length 14 with size 32 and ID 1
+[2026-03-27T18:05:04.851Z] [debug] Searching for devices
+[2026-03-27T18:05:04.851Z] [debug] Queueing Command 73
+[2026-03-27T18:05:05.852Z] [debug] Queueing Command 73
+[2026-03-27T18:05:06.851Z] [debug] Searching for devices
+[2026-03-27T18:05:06.851Z] [debug] Queueing Command 73
+[2026-03-27T18:05:07.484Z] [debug] Setting in focus to  false
+[2026-03-27T18:37:33.243Z] [debug] Setting in focus to  true
+[2026-03-27T18:37:34.246Z] [debug] Queueing Command 73
+[2026-03-27T18:37:34.616Z] [debug] Setting in focus to  false
+[2026-03-27T19:03:55.289Z] [debug] Setting in focus to  true
+[2026-03-27T19:03:55.315Z] [debug] Setting in focus to  false
+[2026-03-28T04:23:47.586Z] [info] 5.2.5
+[2026-03-28T04:23:48.491Z] [error] Cannot set as default protocol client for wootwoot
+[2026-03-28T04:23:48.544Z] [error] Cannot set as default protocol client for web+wootwoot
+[2026-03-28T04:23:48.869Z] [debug] Navigated, listening to 'console-message'
+[2026-03-28T04:23:49.412Z] [warn] (electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-03-28T04:23:49.413Z] [debug] Initializing Electron integration
+[2026-03-28T04:23:49.413Z] [debug] WebContents wants to disable listening to 'console-message'
+[2026-03-28T04:23:49.413Z] [debug] In-browser logging applied
+[2026-03-28T04:23:49.414Z] [debug] Electron integration initialized
+[2026-03-28T04:23:49.414Z] [info] Environment integration initialized
+[2026-03-28T04:23:49.439Z] [debug] Not a v4 store
+[2026-03-28T04:23:49.443Z] [debug] Attempt Init
+[2026-03-28T04:23:49.444Z] [debug] Setting in focus to  false
+[2026-03-28T04:23:49.514Z] [debug] [RenderApp] loaded:  false
+[2026-03-28T04:23:49.516Z] [debug] [RenderApp] Complete
+[2026-03-28T04:23:49.520Z] [debug] Stored state true
+[2026-03-28T04:23:49.521Z] [debug] Full-store rehydration
+[2026-03-28T04:23:49.521Z] [debug] Store migration
+[2026-03-28T04:23:49.521Z] [debug] Profile re-migration
+[2026-03-28T04:23:49.521Z] [debug] Post-migration
+[2026-03-28T04:23:49.522Z] [debug] Initing store after persist
+[2026-03-28T04:23:49.524Z] [debug] Index was invalid, so here's the new index { previous: { deviceId: '', deviceProfile: 0 }, newIndex: { deviceProfile: 0, deviceId: '112487514425603' } }
+[2026-03-28T04:23:49.524Z] [info] Change desktop update channel to stable
+[2026-03-28T04:23:49.525Z] [info] Update channel changed to stable
+[2026-03-28T04:23:49.525Z] [info] We found en for 'en-US'
+[2026-03-28T04:23:49.525Z] [info] We found en for 'en-US'
+[2026-03-28T04:23:49.525Z] [info] Using default en language for 'en-US'
+[2026-03-28T04:23:49.527Z] [debug] Analog SDK is not installed
+[2026-03-28T04:23:49.533Z] [debug] Rendering interface
+[2026-03-28T04:23:49.613Z] [debug] Rendering interface
+[2026-03-28T04:23:50.030Z] [info] Checking for update
+[2026-03-28T04:23:50.030Z] [info] Checking for updates
+[2026-03-28T04:23:50.031Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-28T04:23:50.064Z] [debug] Setting in focus to  true
+[2026-03-28T04:23:50.065Z] [debug] Searching for devices
+[2026-03-28T04:23:50.066Z] [debug] Giving permissions for device { deviceType: 'hid', origin: 'file://', device: { collections: [ { children: [], collectionType: 1, featureReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 7, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206640 ], wrap: false } ], reportId: 1 } ], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 2046, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206594 ], wrap: false } ], reportId: 6 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1022, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206604 ], wrap: false } ], reportId: 5 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 510, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206614 ], wrap: false } ], reportId: 4 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 254, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206624 ], wrap: false } ], reportId: 3 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 62, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206634 ], wrap: false } ], reportId: 2 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 32, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206644 ], wrap: false } ], reportId: 1 } ], outputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 2046, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206592 ], wrap: false } ], reportId: 6 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1022, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206602 ], wrap: false } ], reportId: 5 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 510, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206612 ], wrap: false } ], reportId: 4 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 254, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206622 ], wrap: false } ], reportId: 3 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 62, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206632 ], wrap: false } ], reportId: 2 }, { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 255, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 32, reportSize: 8, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [ -11206642 ], wrap: false } ], reportId: 1 } ], usage: 1, usagePage: 65365 } ], name: 'Wooting Wooting 60HE v2', productId: 4930, serialNumber: 'A02B2544W05T06100S03H02487', vendorId: 12771 } }
+[2026-03-28T04:23:50.094Z] [error] Failed to fetch current version Error: Failed to fetch (localhost:50052)
+    at async file:///assets/index-7LuXO-mB.js:1:952513
+    at async a0I (file:///assets/index-7LuXO-mB.js:1:953127)
+[2026-03-28T04:23:50.095Z] [debug] Connected to background service successfully
+[2026-03-28T04:23:50.193Z] [debug] [RenderApp] loaded:  true
+[2026-03-28T04:23:50.222Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-28T04:23:50.372Z] [debug] Determined device to have interface revision  V3
+[2026-03-28T04:23:50.372Z] [info] Found device  WOOTING_60HE_V2
+[2026-03-28T04:23:50.372Z] [debug] Ensuring there's a valid connection
+[2026-03-28T04:23:50.373Z] [debug] Queueing Command 0
+[2026-03-28T04:23:50.387Z] [info] Successfully pinged device
+[2026-03-28T04:23:50.387Z] [debug] Queueing Command 3
+[2026-03-28T04:23:50.399Z] [debug] Queueing Command 19
+[2026-03-28T04:23:50.416Z] [debug] Queueing Command 1
+[2026-03-28T04:23:50.432Z] [info] Device WOOTING_60HE_V2 found with serial A02B2544W05T06100S03H02487 (ID: 112487514425603) has version 2.13.0-beta.2
+[2026-03-28T04:23:50.432Z] [debug] Queueing Command 19
+[2026-03-28T04:23:50.444Z] [debug] Queueing Command 59
+[2026-03-28T04:23:50.457Z] [debug] Queueing Command 3
+[2026-03-28T04:23:50.468Z] [debug] Queueing Command 3
+[2026-03-28T04:23:50.480Z] [debug] Queueing Command 62
+[2026-03-28T04:23:50.491Z] [info] Determined profile count to be 2
+[2026-03-28T04:23:50.491Z] [debug] Queueing Command 72
+[2026-03-28T04:23:50.503Z] [debug] Profile save tracker value for 0 profile is: 269, we know it as 268
+[2026-03-28T04:23:50.503Z] [debug] Queueing Command 72
+[2026-03-28T04:23:50.515Z] [debug] Profile save tracker value for 1 profile is: 191, we know it as 191
+[2026-03-28T04:23:50.515Z] [info] Profile hasn't changed, no need to load it { profileIndex: 1, trackerValue: 191 }
+[2026-03-28T04:23:50.523Z] [debug] Queueing Command 19
+[2026-03-28T04:23:50.574Z] [info] Update for version 5.2.5 is not available (latest version: 5.2.5, downgrade is allowed).
+[2026-03-28T04:23:50.574Z] [info] Update not available { version: '5.2.5', files: [ { url: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', size: 151938089, blockMapSize: 160829 } ], path: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', releaseDate: '2026-03-03T15:09:03.305Z' }
+[2026-03-28T04:23:50.575Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-28T04:23:50.586Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-28T04:23:50.630Z] [debug] Queueing Command 81
+[2026-03-28T04:23:50.642Z] [debug] Queueing Command 3
+[2026-03-28T04:23:50.653Z] [debug] Queueing Command 3
+[2026-03-28T04:23:50.665Z] [debug] Queueing Command 19
+[2026-03-28T04:23:50.681Z] [debug] Queueing Command 79
+[2026-03-28T04:23:50.694Z] [debug] Queueing Command 79
+[2026-03-28T04:23:50.721Z] [debug] Queueing Command 11
+[2026-03-28T04:23:50.723Z] [info] Rendering NavContent while device is loading
+[2026-03-28T04:23:50.815Z] [debug] Queueing Command 19
+[2026-03-28T04:23:50.828Z] [debug] Queueing Command 51
+[2026-03-28T04:23:50.841Z] [debug] Loading Profile  0
+[2026-03-28T04:23:50.841Z] [debug] Loading Color profile  0
+[2026-03-28T04:23:50.841Z] [debug] Queueing Command 50
+[2026-03-28T04:23:50.854Z] [debug] Queueing Command 35
+[2026-03-28T04:23:50.865Z] [debug] Queueing Command 36
+[2026-03-28T04:23:50.877Z] [debug] Queueing Command 57
+[2026-03-28T04:23:50.888Z] [debug] Queueing Command 57
+[2026-03-28T04:23:50.899Z] [debug] Queueing Command 57
+[2026-03-28T04:23:50.912Z] [debug] Loading Keyboard profile  0
+[2026-03-28T04:23:50.912Z] [debug] Queueing Command 39
+[2026-03-28T04:23:50.924Z] [debug] Queueing Command 54
+[2026-03-28T04:23:50.935Z] [debug] Queueing Command 61
+[2026-03-28T04:23:50.947Z] [debug] Loading Gamepad profile  0
+[2026-03-28T04:23:50.947Z] [debug] Queueing Command 41
+[2026-03-28T04:23:50.960Z] [debug] Queueing Command 40
+[2026-03-28T04:23:50.972Z] [debug] Loading Remap profile  0
+[2026-03-28T04:23:50.972Z] [debug] Queueing Command 48
+[2026-03-28T04:23:50.984Z] [debug] Queueing Command 48
+[2026-03-28T04:23:50.995Z] [debug] Queueing Command 48
+[2026-03-28T04:23:51.008Z] [debug] Loading Actuation profile  0
+[2026-03-28T04:23:51.008Z] [debug] Queueing Command 49
+[2026-03-28T04:23:51.020Z] [debug] Loading AKCProfile 0
+[2026-03-28T04:23:51.020Z] [debug] Queueing Command 52
+[2026-03-28T04:23:51.032Z] [debug] Loading Profile Metadata  0
+[2026-03-28T04:23:51.032Z] [debug] Queueing Command 55
+[2026-03-28T04:23:51.045Z] [debug] Finished loading Profile  0
+[2026-03-28T04:23:51.045Z] [debug] Finalizing loading of Profile  0
+[2026-03-28T04:23:51.045Z] [debug] Finalizing loading of Profile  1
+[2026-03-28T04:23:51.096Z] [debug] Subscribe to analog
+[2026-03-28T04:23:51.617Z] [debug] Firmware Update info result:  { latestFirmwareVersion: '2.12.5', updateRequired: false, title: '80HE TenZ Takeover', description: '- Added support for 80HE TenZ Takeover keyboards.' }
+[2026-03-28T04:23:52.048Z] [debug] Queueing Command 73
+[2026-03-28T04:23:52.066Z] [debug] Searching for devices
+[2026-03-28T04:23:52.284Z] [debug] Setting in focus to  false
+[2026-03-28T04:25:19.069Z] [debug] Setting in focus to  true
+[2026-03-28T04:25:20.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:21.070Z] [debug] Searching for devices
+[2026-03-28T04:25:21.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:22.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:22.201Z] [debug] Unsubscribe from analog
+[2026-03-28T04:25:23.070Z] [debug] Searching for devices
+[2026-03-28T04:25:23.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:24.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:25.069Z] [debug] Searching for devices
+[2026-03-28T04:25:25.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:26.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:27.071Z] [debug] Searching for devices
+[2026-03-28T04:25:27.077Z] [debug] Queueing Command 73
+[2026-03-28T04:25:28.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:29.069Z] [debug] Searching for devices
+[2026-03-28T04:25:29.077Z] [debug] Queueing Command 73
+[2026-03-28T04:25:30.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:31.071Z] [debug] Searching for devices
+[2026-03-28T04:25:31.079Z] [debug] Queueing Command 73
+[2026-03-28T04:25:32.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:33.071Z] [debug] Searching for devices
+[2026-03-28T04:25:33.077Z] [debug] Queueing Command 73
+[2026-03-28T04:25:34.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:35.071Z] [debug] Searching for devices
+[2026-03-28T04:25:35.079Z] [debug] Queueing Command 73
+[2026-03-28T04:25:36.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:37.071Z] [debug] Searching for devices
+[2026-03-28T04:25:37.079Z] [debug] Queueing Command 73
+[2026-03-28T04:25:38.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:39.070Z] [debug] Searching for devices
+[2026-03-28T04:25:39.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:39.359Z] [debug] Subscribe to analog
+[2026-03-28T04:25:40.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:41.070Z] [debug] Searching for devices
+[2026-03-28T04:25:41.085Z] [debug] Queueing Command 73
+[2026-03-28T04:25:41.145Z] [debug] Queueing Command 23
+[2026-03-28T04:25:41.148Z] [debug] Queueing report 14
+[2026-03-28T04:25:41.149Z] [debug] Queueing report 19
+[2026-03-28T04:25:41.149Z] [debug] Queueing report 18
+[2026-03-28T04:25:41.150Z] [debug] Queueing report 24
+[2026-03-28T04:25:41.150Z] [debug] Queueing report 26
+[2026-03-28T04:25:41.171Z] [debug] Unsubscribe from analog
+[2026-03-28T04:25:41.171Z] [debug] Subscribe to analog
+[2026-03-28T04:25:41.174Z] [debug] Queueing report 29
+[2026-03-28T04:25:41.223Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-28T04:25:41.281Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-28T04:25:41.282Z] [debug] Queueing report 15
+[2026-03-28T04:25:41.292Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:25:41.294Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:25:41.295Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T04:25:41.298Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:25:41.299Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-28T04:25:41.299Z] [debug] Queueing report 17
+[2026-03-28T04:25:41.300Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-28T04:25:41.301Z] [debug] Queueing report 22
+[2026-03-28T04:25:41.302Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-28T04:25:42.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:43.075Z] [debug] Searching for devices
+[2026-03-28T04:25:43.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:43.634Z] [debug] Unsubscribe from analog
+[2026-03-28T04:25:43.679Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-28T04:25:43.697Z] [debug] Exiting live colours thread
+[2026-03-28T04:25:44.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:45.070Z] [debug] Searching for devices
+[2026-03-28T04:25:45.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:46.125Z] [debug] Queueing Command 73
+[2026-03-28T04:25:47.070Z] [debug] Searching for devices
+[2026-03-28T04:25:47.080Z] [debug] Queueing Command 73
+[2026-03-28T04:25:48.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:49.070Z] [debug] Searching for devices
+[2026-03-28T04:25:49.077Z] [debug] Queueing Command 73
+[2026-03-28T04:25:50.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:51.077Z] [debug] Searching for devices
+[2026-03-28T04:25:51.077Z] [debug] Queueing Command 73
+[2026-03-28T04:25:52.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:53.070Z] [debug] Searching for devices
+[2026-03-28T04:25:53.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:54.095Z] [debug] Queueing Command 73
+[2026-03-28T04:25:55.070Z] [debug] Searching for devices
+[2026-03-28T04:25:55.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:55.273Z] [debug] Queueing Command 23
+[2026-03-28T04:25:55.274Z] [debug] Queueing report 14
+[2026-03-28T04:25:55.275Z] [debug] Queueing report 19
+[2026-03-28T04:25:55.275Z] [debug] Queueing report 18
+[2026-03-28T04:25:55.275Z] [debug] Queueing report 24
+[2026-03-28T04:25:55.275Z] [debug] Queueing report 26
+[2026-03-28T04:25:55.362Z] [debug] Queueing report 29
+[2026-03-28T04:25:55.440Z] [debug] Sending report of length 130 with size 254 and ID 3
+[2026-03-28T04:25:55.488Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-28T04:25:55.488Z] [debug] Queueing report 15
+[2026-03-28T04:25:55.492Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:25:55.493Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:25:55.494Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T04:25:55.494Z] [debug] Sending report of length 18 with size 32 and ID 1
+[2026-03-28T04:25:55.498Z] [debug] Sending report of length 122 with size 254 and ID 3
+[2026-03-28T04:25:55.498Z] [debug] Queueing report 17
+[2026-03-28T04:25:55.499Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-28T04:25:55.499Z] [debug] Queueing report 22
+[2026-03-28T04:25:55.500Z] [debug] Sending report of length 21 with size 32 and ID 1
+[2026-03-28T04:25:56.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:57.070Z] [debug] Searching for devices
+[2026-03-28T04:25:57.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:58.075Z] [debug] Queueing Command 73
+[2026-03-28T04:25:59.070Z] [debug] Searching for devices
+[2026-03-28T04:25:59.076Z] [debug] Queueing Command 73
+[2026-03-28T04:25:59.592Z] [debug] Setting in focus to  false
+[2026-03-28T04:30:30.584Z] [debug] Setting in focus to  true
+[2026-03-28T04:30:31.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:32.584Z] [debug] Searching for devices
+[2026-03-28T04:30:32.587Z] [debug] Queueing Command 73
+[2026-03-28T04:30:33.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:34.587Z] [debug] Searching for devices
+[2026-03-28T04:30:34.587Z] [debug] Queueing Command 73
+[2026-03-28T04:30:35.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:36.584Z] [debug] Searching for devices
+[2026-03-28T04:30:36.588Z] [debug] Queueing Command 73
+[2026-03-28T04:30:37.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:38.585Z] [debug] Searching for devices
+[2026-03-28T04:30:38.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:39.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:40.585Z] [debug] Searching for devices
+[2026-03-28T04:30:40.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:41.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:42.584Z] [debug] Searching for devices
+[2026-03-28T04:30:42.587Z] [debug] Queueing Command 73
+[2026-03-28T04:30:43.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:44.585Z] [debug] Searching for devices
+[2026-03-28T04:30:44.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:45.585Z] [debug] Queueing Command 73
+[2026-03-28T04:30:46.586Z] [debug] Searching for devices
+[2026-03-28T04:30:46.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:47.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:48.585Z] [debug] Searching for devices
+[2026-03-28T04:30:48.585Z] [debug] Queueing Command 73
+[2026-03-28T04:30:49.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:50.585Z] [debug] Searching for devices
+[2026-03-28T04:30:50.587Z] [debug] Queueing Command 73
+[2026-03-28T04:30:51.597Z] [debug] Queueing Command 73
+[2026-03-28T04:30:52.585Z] [debug] Searching for devices
+[2026-03-28T04:30:52.588Z] [debug] Queueing Command 73
+[2026-03-28T04:30:53.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:54.585Z] [debug] Searching for devices
+[2026-03-28T04:30:54.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:55.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:56.585Z] [debug] Searching for devices
+[2026-03-28T04:30:56.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:57.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:58.585Z] [debug] Searching for devices
+[2026-03-28T04:30:58.586Z] [debug] Queueing Command 73
+[2026-03-28T04:30:59.585Z] [debug] Queueing Command 73
+[2026-03-28T04:31:00.586Z] [debug] Searching for devices
+[2026-03-28T04:31:00.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:01.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:02.586Z] [debug] Searching for devices
+[2026-03-28T04:31:02.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:03.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:04.586Z] [debug] Searching for devices
+[2026-03-28T04:31:04.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:05.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:06.585Z] [debug] Searching for devices
+[2026-03-28T04:31:06.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:07.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:08.585Z] [debug] Searching for devices
+[2026-03-28T04:31:08.587Z] [debug] Queueing Command 73
+[2026-03-28T04:31:09.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:10.585Z] [debug] Searching for devices
+[2026-03-28T04:31:10.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:11.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:12.252Z] [info] SAVING PROFILE 1 START
+[2026-03-28T04:31:12.253Z] [debug] Queueing report 22
+[2026-03-28T04:31:12.253Z] [debug] Sending report of length 21 with size 32 and ID 1
+[2026-03-28T04:31:12.313Z] [debug] Queueing report 14
+[2026-03-28T04:31:12.313Z] [debug] Sending report of length 130 with size 254 and ID 3
+[2026-03-28T04:31:12.316Z] [debug] Queueing report 15
+[2026-03-28T04:31:12.316Z] [debug] Sending report of length 122 with size 254 and ID 3
+[2026-03-28T04:31:12.317Z] [debug] Queueing Command 8
+[2026-03-28T04:31:12.409Z] [debug] Queueing report 27
+[2026-03-28T04:31:12.409Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-28T04:31:12.411Z] [debug] Queueing report 27
+[2026-03-28T04:31:12.411Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-28T04:31:12.419Z] [debug] Queueing report 27
+[2026-03-28T04:31:12.419Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-28T04:31:12.480Z] [debug] Queueing report 27
+[2026-03-28T04:31:12.480Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-28T04:31:12.489Z] [debug] Queueing report 29
+[2026-03-28T04:31:12.489Z] [debug] Sending report of length 18 with size 32 and ID 1
+[2026-03-28T04:31:12.496Z] [debug] Queueing report 17
+[2026-03-28T04:31:12.496Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-28T04:31:12.511Z] [debug] Queueing report 19
+[2026-03-28T04:31:12.511Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-28T04:31:12.518Z] [debug] Queueing report 18
+[2026-03-28T04:31:12.518Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:31:12.526Z] [debug] Queueing report 20
+[2026-03-28T04:31:12.527Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-28T04:31:12.534Z] [debug] Queueing report 20
+[2026-03-28T04:31:12.534Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-28T04:31:12.542Z] [debug] Queueing report 20
+[2026-03-28T04:31:12.542Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-28T04:31:12.550Z] [debug] Queueing report 20
+[2026-03-28T04:31:12.551Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-28T04:31:12.559Z] [debug] Queueing report 21
+[2026-03-28T04:31:12.559Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:31:12.567Z] [debug] Queueing report 24
+[2026-03-28T04:31:12.568Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:31:12.576Z] [debug] Queueing Command 53
+[2026-03-28T04:31:12.587Z] [debug] Searching for devices
+[2026-03-28T04:31:12.587Z] [debug] Queueing Command 73
+[2026-03-28T04:31:12.597Z] [debug] Queueing report 26
+[2026-03-28T04:31:12.608Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T04:31:12.608Z] [info] SAVING PROFILE 1 END
+[2026-03-28T04:31:12.609Z] [debug] Queueing Command 72
+[2026-03-28T04:31:12.623Z] [debug] Profile save tracker value for profile  1 210
+[2026-03-28T04:31:12.624Z] [debug] Queueing report 26
+[2026-03-28T04:31:12.625Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T04:31:12.625Z] [debug] Queueing report 23
+[2026-03-28T04:31:12.660Z] [debug] Sending report of length 14 with size 32 and ID 1
+[2026-03-28T04:31:13.586Z] [debug] Queueing Command 73
+[2026-03-28T04:31:13.960Z] [debug] Setting in focus to  false
+[2026-03-28T04:48:58.454Z] [debug] Setting in focus to  true
+[2026-03-28T04:48:59.456Z] [debug] Queueing Command 73
+[2026-03-28T04:48:59.469Z] [debug] We found the keyboard to be on index 0 which is different than 1. Updating...
+[2026-03-28T04:48:59.470Z] [debug] Queueing report 14
+[2026-03-28T04:48:59.470Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-28T04:48:59.470Z] [debug] Queueing report 19
+[2026-03-28T04:48:59.470Z] [debug] Queueing report 18
+[2026-03-28T04:48:59.470Z] [debug] Queueing report 24
+[2026-03-28T04:48:59.471Z] [debug] Queueing report 26
+[2026-03-28T04:48:59.471Z] [debug] Queueing report 29
+[2026-03-28T04:48:59.587Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-28T04:48:59.587Z] [debug] Queueing report 15
+[2026-03-28T04:48:59.647Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:48:59.672Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:48:59.676Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T04:48:59.677Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:48:59.677Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-28T04:48:59.678Z] [debug] Queueing report 17
+[2026-03-28T04:48:59.679Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-28T04:48:59.680Z] [debug] Queueing report 22
+[2026-03-28T04:48:59.680Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-28T04:49:00.454Z] [debug] Searching for devices
+[2026-03-28T04:49:00.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:01.488Z] [debug] Queueing Command 73
+[2026-03-28T04:49:02.456Z] [debug] Searching for devices
+[2026-03-28T04:49:02.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:02.554Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-28T04:49:02.564Z] [debug] Exiting live colours thread
+[2026-03-28T04:49:03.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:04.455Z] [debug] Searching for devices
+[2026-03-28T04:49:04.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:05.035Z] [debug] Queueing Command 23
+[2026-03-28T04:49:05.039Z] [debug] Queueing report 14
+[2026-03-28T04:49:05.040Z] [debug] Queueing report 19
+[2026-03-28T04:49:05.040Z] [debug] Queueing report 18
+[2026-03-28T04:49:05.040Z] [debug] Queueing report 24
+[2026-03-28T04:49:05.040Z] [debug] Queueing report 26
+[2026-03-28T04:49:05.068Z] [debug] Queueing report 29
+[2026-03-28T04:49:05.101Z] [debug] Sending report of length 130 with size 254 and ID 3
+[2026-03-28T04:49:05.144Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-28T04:49:05.145Z] [debug] Queueing report 15
+[2026-03-28T04:49:05.151Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:49:05.152Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:49:05.153Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T04:49:05.153Z] [debug] Sending report of length 18 with size 32 and ID 1
+[2026-03-28T04:49:05.154Z] [debug] Sending report of length 122 with size 254 and ID 3
+[2026-03-28T04:49:05.154Z] [debug] Queueing report 17
+[2026-03-28T04:49:05.157Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-28T04:49:05.157Z] [debug] Queueing report 22
+[2026-03-28T04:49:05.159Z] [debug] Sending report of length 21 with size 32 and ID 1
+[2026-03-28T04:49:05.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:06.454Z] [debug] Searching for devices
+[2026-03-28T04:49:06.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:07.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:08.454Z] [debug] Searching for devices
+[2026-03-28T04:49:08.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:09.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:10.455Z] [debug] Searching for devices
+[2026-03-28T04:49:10.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:11.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:12.454Z] [debug] Searching for devices
+[2026-03-28T04:49:12.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:13.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:14.454Z] [debug] Searching for devices
+[2026-03-28T04:49:14.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:15.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:16.454Z] [debug] Searching for devices
+[2026-03-28T04:49:16.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:17.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:18.455Z] [debug] Searching for devices
+[2026-03-28T04:49:18.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:19.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:20.455Z] [debug] Searching for devices
+[2026-03-28T04:49:20.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:21.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:22.454Z] [debug] Searching for devices
+[2026-03-28T04:49:22.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:23.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:23.683Z] [debug] Queueing Command 23
+[2026-03-28T04:49:23.684Z] [debug] Queueing report 14
+[2026-03-28T04:49:23.684Z] [debug] Queueing report 19
+[2026-03-28T04:49:23.685Z] [debug] Queueing report 18
+[2026-03-28T04:49:23.685Z] [debug] Queueing report 24
+[2026-03-28T04:49:23.685Z] [debug] Queueing report 26
+[2026-03-28T04:49:23.777Z] [debug] Queueing report 29
+[2026-03-28T04:49:23.865Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-28T04:49:23.909Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-28T04:49:23.909Z] [debug] Queueing report 15
+[2026-03-28T04:49:23.913Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:49:23.914Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:49:23.915Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T04:49:23.917Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:49:23.920Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-28T04:49:23.920Z] [debug] Queueing report 17
+[2026-03-28T04:49:23.922Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-28T04:49:23.922Z] [debug] Queueing report 22
+[2026-03-28T04:49:23.922Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-28T04:49:24.454Z] [debug] Searching for devices
+[2026-03-28T04:49:24.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:25.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:26.455Z] [debug] Searching for devices
+[2026-03-28T04:49:26.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:27.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:28.455Z] [debug] Searching for devices
+[2026-03-28T04:49:28.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:29.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:30.454Z] [debug] Searching for devices
+[2026-03-28T04:49:30.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:31.280Z] [debug] Queueing Command 23
+[2026-03-28T04:49:31.281Z] [debug] Queueing report 14
+[2026-03-28T04:49:31.281Z] [debug] Queueing report 19
+[2026-03-28T04:49:31.281Z] [debug] Queueing report 18
+[2026-03-28T04:49:31.282Z] [debug] Queueing report 24
+[2026-03-28T04:49:31.282Z] [debug] Queueing report 26
+[2026-03-28T04:49:31.356Z] [debug] Queueing report 29
+[2026-03-28T04:49:31.425Z] [debug] Sending report of length 130 with size 254 and ID 3
+[2026-03-28T04:49:31.468Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-28T04:49:31.468Z] [debug] Queueing report 15
+[2026-03-28T04:49:31.473Z] [debug] Queueing Command 73
+[2026-03-28T04:49:31.473Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:49:31.474Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T04:49:31.476Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T04:49:31.476Z] [debug] Sending report of length 18 with size 32 and ID 1
+[2026-03-28T04:49:31.481Z] [debug] Sending report of length 122 with size 254 and ID 3
+[2026-03-28T04:49:31.481Z] [debug] Queueing report 17
+[2026-03-28T04:49:31.482Z] [debug] Queueing report 22
+[2026-03-28T04:49:31.493Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-28T04:49:31.494Z] [debug] Sending report of length 21 with size 32 and ID 1
+[2026-03-28T04:49:32.454Z] [debug] Searching for devices
+[2026-03-28T04:49:32.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:33.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:34.454Z] [debug] Searching for devices
+[2026-03-28T04:49:34.458Z] [debug] Queueing Command 73
+[2026-03-28T04:49:35.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:36.454Z] [debug] Searching for devices
+[2026-03-28T04:49:36.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:37.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:38.454Z] [debug] Searching for devices
+[2026-03-28T04:49:38.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:39.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:40.454Z] [debug] Searching for devices
+[2026-03-28T04:49:40.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:41.455Z] [debug] Queueing Command 73
+[2026-03-28T04:49:42.454Z] [debug] Searching for devices
+[2026-03-28T04:49:42.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:43.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:44.455Z] [debug] Searching for devices
+[2026-03-28T04:49:44.457Z] [debug] Queueing Command 73
+[2026-03-28T04:49:45.456Z] [debug] Queueing Command 73
+[2026-03-28T04:49:46.346Z] [debug] Setting in focus to  false
+[2026-03-28T04:49:49.528Z] [debug] Setting in focus to  true
+[2026-03-28T04:49:50.531Z] [debug] Queueing Command 73
+[2026-03-28T04:49:51.529Z] [debug] Searching for devices
+[2026-03-28T04:49:51.531Z] [debug] Queueing Command 73
+[2026-03-28T06:19:01.082Z] [info] 5.2.5
+[2026-03-28T06:19:01.667Z] [error] Cannot set as default protocol client for wootwoot
+[2026-03-28T06:19:01.705Z] [error] Cannot set as default protocol client for web+wootwoot
+[2026-03-28T06:19:01.911Z] [debug] Navigated, listening to 'console-message'
+[2026-03-28T06:19:02.296Z] [warn] (electron) 'console-message' arguments are deprecated and will be removed. Please use Event<WebContentsConsoleMessageEventParams> object instead.
+[2026-03-28T06:19:02.296Z] [debug] Initializing Electron integration
+[2026-03-28T06:19:02.296Z] [debug] WebContents wants to disable listening to 'console-message'
+[2026-03-28T06:19:02.297Z] [debug] In-browser logging applied
+[2026-03-28T06:19:02.297Z] [debug] Electron integration initialized
+[2026-03-28T06:19:02.297Z] [info] Environment integration initialized
+[2026-03-28T06:19:02.312Z] [debug] Not a v4 store
+[2026-03-28T06:19:02.314Z] [debug] Attempt Init
+[2026-03-28T06:19:02.315Z] [debug] Setting in focus to  false
+[2026-03-28T06:19:02.372Z] [debug] [RenderApp] loaded:  false
+[2026-03-28T06:19:02.373Z] [debug] [RenderApp] Complete
+[2026-03-28T06:19:02.377Z] [debug] Stored state true
+[2026-03-28T06:19:02.377Z] [debug] Full-store rehydration
+[2026-03-28T06:19:02.377Z] [debug] Store migration
+[2026-03-28T06:19:02.377Z] [debug] Profile re-migration
+[2026-03-28T06:19:02.378Z] [debug] Post-migration
+[2026-03-28T06:19:02.378Z] [debug] Initing store after persist
+[2026-03-28T06:19:02.379Z] [debug] Index was invalid, so here's the new index { previous: { deviceId: '', deviceProfile: 0 }, newIndex: { deviceProfile: 1, deviceId: '112487514425603' } }
+[2026-03-28T06:19:02.379Z] [info] Change desktop update channel to stable
+[2026-03-28T06:19:02.380Z] [info] Update channel changed to stable
+[2026-03-28T06:19:02.380Z] [info] We found en for 'en-US'
+[2026-03-28T06:19:02.380Z] [info] We found en for 'en-US'
+[2026-03-28T06:19:02.380Z] [info] Using default en language for 'en-US'
+[2026-03-28T06:19:02.382Z] [debug] Analog SDK is not installed
+[2026-03-28T06:19:02.385Z] [debug] Rendering interface
+[2026-03-28T06:19:02.431Z] [debug] Rendering interface
+[2026-03-28T06:19:02.713Z] [error] Failed to fetch current version Error: Failed to fetch (localhost:50052)
+    at async file:///assets/index-7LuXO-mB.js:1:952513
+    at async a0I (file:///assets/index-7LuXO-mB.js:1:953127)
+[2026-03-28T06:19:02.713Z] [debug] Connected to background service successfully
+[2026-03-28T06:19:03.085Z] [info] Checking for update
+[2026-03-28T06:19:03.086Z] [info] Checking for updates
+[2026-03-28T06:19:03.086Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-28T06:19:03.088Z] [debug] [RenderApp] loaded:  true
+[2026-03-28T06:19:03.121Z] [debug] Setting in focus to  true
+[2026-03-28T06:19:03.121Z] [debug] Searching for devices
+[2026-03-28T06:19:03.123Z] [debug] Giving permissions for device { deviceType: 'hid', origin: 'file://', device: { collections: [ { children: [], collectionType: 1, featureReports: [], inputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 8, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458983, usageMinimum: 458976, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 46, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458801, usageMinimum: 458756, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 2, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 105, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458907, usageMinimum: 458803, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 7, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 8, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458916, usageMinimum: 458909, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 46, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 458973, usageMinimum: 458928, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 2, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false } ], reportId: 0 } ], outputReports: [ { items: [ { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: false, isBufferedBytes: false, isConstant: false, isLinear: true, isRange: true, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 5, reportSize: 1, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usageMaximum: 524293, usageMinimum: 524289, wrap: false }, { hasNull: false, hasPreferredState: true, isAbsolute: true, isArray: true, isBufferedBytes: false, isConstant: true, isLinear: true, isRange: false, isVolatile: false, logicalMaximum: 1, logicalMinimum: 0, physicalMaximum: 0, physicalMinimum: 0, reportCount: 1, reportSize: 3, unitExponent: 0, unitFactorCurrentExponent: 0, unitFactorLengthExponent: 0, unitFactorLuminousIntensityExponent: 0, unitFactorMassExponent: 0, unitFactorTemperatureExponent: 0, unitFactorTimeExponent: 0, unitSystem: 'none', usages: [], wrap: false } ], reportId: 0 } ], usage: 6, usagePage: 1 } ], name: 'Wooting Wooting 60HE v2', productId: 4930, serialNumber: 'A02B2544W05T06100S03H02487', vendorId: 12771 } }
+[2026-03-28T06:19:03.176Z] [debug] Setting in focus to  false
+[2026-03-28T06:19:03.206Z] [debug] Setting in focus to  true
+[2026-03-28T06:19:03.206Z] [debug] Searching for devices
+[2026-03-28T06:19:03.240Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_CHECKING_FOR_UPDATES' }
+[2026-03-28T06:19:03.284Z] [error] Failed to create device  {} {}
+[2026-03-28T06:19:03.389Z] [debug] Determined device to have interface revision  V3
+[2026-03-28T06:19:03.390Z] [info] Found device  WOOTING_60HE_V2
+[2026-03-28T06:19:03.390Z] [debug] Ensuring there's a valid connection
+[2026-03-28T06:19:03.390Z] [debug] Queueing Command 0
+[2026-03-28T06:19:03.402Z] [info] Successfully pinged device
+[2026-03-28T06:19:03.402Z] [debug] Queueing Command 3
+[2026-03-28T06:19:03.414Z] [debug] Queueing Command 19
+[2026-03-28T06:19:03.429Z] [debug] Queueing Command 1
+[2026-03-28T06:19:03.443Z] [info] Device WOOTING_60HE_V2 found with serial A02B2544W05T06100S03H02487 (ID: 112487514425603) has version 2.13.0-beta.2
+[2026-03-28T06:19:03.443Z] [debug] Queueing Command 19
+[2026-03-28T06:19:03.456Z] [debug] Queueing Command 59
+[2026-03-28T06:19:03.468Z] [debug] Queueing Command 3
+[2026-03-28T06:19:03.479Z] [debug] Queueing Command 3
+[2026-03-28T06:19:03.491Z] [debug] Queueing Command 62
+[2026-03-28T06:19:03.512Z] [info] Determined profile count to be 2
+[2026-03-28T06:19:03.512Z] [debug] Queueing Command 72
+[2026-03-28T06:19:03.524Z] [debug] Profile save tracker value for 0 profile is: 270, we know it as 269
+[2026-03-28T06:19:03.524Z] [debug] Queueing Command 72
+[2026-03-28T06:19:03.536Z] [debug] Profile save tracker value for 1 profile is: 210, we know it as 210
+[2026-03-28T06:19:03.536Z] [info] Profile hasn't changed, no need to load it { profileIndex: 1, trackerValue: 210 }
+[2026-03-28T06:19:03.541Z] [debug] Queueing Command 19
+[2026-03-28T06:19:03.587Z] [debug] Queueing Command 81
+[2026-03-28T06:19:03.599Z] [debug] Queueing Command 3
+[2026-03-28T06:19:03.610Z] [debug] Queueing Command 3
+[2026-03-28T06:19:03.621Z] [debug] Queueing Command 19
+[2026-03-28T06:19:03.635Z] [debug] Queueing Command 79
+[2026-03-28T06:19:03.647Z] [debug] Queueing Command 79
+[2026-03-28T06:19:03.668Z] [debug] Queueing Command 11
+[2026-03-28T06:19:03.669Z] [info] Rendering NavContent while device is loading
+[2026-03-28T06:19:03.734Z] [debug] Queueing Command 19
+[2026-03-28T06:19:03.741Z] [info] Update for version 5.2.5 is not available (latest version: 5.2.5, downgrade is allowed).
+[2026-03-28T06:19:03.741Z] [info] Update not available { version: '5.2.5', files: [ { url: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', size: 151938089, blockMapSize: 160829 } ], path: 'Wootility-5.2.5.AppImage', sha512: 'g5/YGx3/TV+sH90r4Cq81Or1I0blJg5rGTXf6DT893OkDZsagJW52iBb/3yBpO11ZEzm4IeSnhtQ3cDmJTjFvg==', releaseDate: '2026-03-03T15:09:03.305Z' }
+[2026-03-28T06:19:03.741Z] [debug] Dispatching from main proc  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-28T06:19:03.743Z] [debug] Received action for dispatch,  { type: 'WOOTILITY_NO_UPDATE_AVAILABLE' }
+[2026-03-28T06:19:03.751Z] [debug] Queueing Command 51
+[2026-03-28T06:19:03.763Z] [debug] Loading Profile  0
+[2026-03-28T06:19:03.763Z] [debug] Loading Color profile  0
+[2026-03-28T06:19:03.764Z] [debug] Queueing Command 50
+[2026-03-28T06:19:03.777Z] [debug] Queueing Command 35
+[2026-03-28T06:19:03.790Z] [debug] Queueing Command 36
+[2026-03-28T06:19:03.801Z] [debug] Queueing Command 57
+[2026-03-28T06:19:03.812Z] [debug] Queueing Command 57
+[2026-03-28T06:19:03.824Z] [debug] Queueing Command 57
+[2026-03-28T06:19:03.838Z] [debug] Loading Keyboard profile  0
+[2026-03-28T06:19:03.839Z] [debug] Queueing Command 39
+[2026-03-28T06:19:03.850Z] [debug] Queueing Command 54
+[2026-03-28T06:19:03.861Z] [debug] Queueing Command 61
+[2026-03-28T06:19:03.873Z] [debug] Loading Gamepad profile  0
+[2026-03-28T06:19:03.874Z] [debug] Queueing Command 41
+[2026-03-28T06:19:03.886Z] [debug] Queueing Command 40
+[2026-03-28T06:19:03.897Z] [debug] Loading Remap profile  0
+[2026-03-28T06:19:03.897Z] [debug] Queueing Command 48
+[2026-03-28T06:19:03.909Z] [debug] Queueing Command 48
+[2026-03-28T06:19:03.921Z] [debug] Queueing Command 48
+[2026-03-28T06:19:03.933Z] [debug] Loading Actuation profile  0
+[2026-03-28T06:19:03.933Z] [debug] Queueing Command 49
+[2026-03-28T06:19:03.945Z] [debug] Loading AKCProfile 0
+[2026-03-28T06:19:03.945Z] [debug] Queueing Command 52
+[2026-03-28T06:19:03.956Z] [debug] Loading Profile Metadata  0
+[2026-03-28T06:19:03.957Z] [debug] Queueing Command 55
+[2026-03-28T06:19:03.968Z] [debug] Finished loading Profile  0
+[2026-03-28T06:19:03.969Z] [debug] Finalizing loading of Profile  0
+[2026-03-28T06:19:03.969Z] [debug] Finalizing loading of Profile  1
+[2026-03-28T06:19:04.001Z] [debug] Subscribe to analog
+[2026-03-28T06:19:04.490Z] [debug] Firmware Update info result:  { latestFirmwareVersion: '2.12.5', updateRequired: false, title: '80HE TenZ Takeover', description: '- Added support for 80HE TenZ Takeover keyboards.' }
+[2026-03-28T06:19:04.974Z] [debug] Queueing Command 73
+[2026-03-28T06:19:05.207Z] [debug] Searching for devices
+[2026-03-28T06:19:06.009Z] [debug] Unsubscribe from analog
+[2026-03-28T06:19:06.050Z] [debug] Cleaning up live colours styles Error: Cleaning up live colours
+[2026-03-28T06:19:06.063Z] [debug] Exiting live colours thread
+[2026-03-28T06:19:06.068Z] [debug] Queueing Command 73
+[2026-03-28T06:19:06.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:07.206Z] [debug] Searching for devices
+[2026-03-28T06:19:07.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:08.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:09.207Z] [debug] Searching for devices
+[2026-03-28T06:19:09.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:10.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:11.207Z] [debug] Searching for devices
+[2026-03-28T06:19:11.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:12.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:13.207Z] [debug] Searching for devices
+[2026-03-28T06:19:13.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:14.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:15.208Z] [debug] Searching for devices
+[2026-03-28T06:19:15.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:16.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:17.208Z] [debug] Searching for devices
+[2026-03-28T06:19:17.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:18.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:19.206Z] [debug] Searching for devices
+[2026-03-28T06:19:19.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:20.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:21.206Z] [debug] Searching for devices
+[2026-03-28T06:19:21.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:22.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:23.206Z] [debug] Searching for devices
+[2026-03-28T06:19:23.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:24.973Z] [debug] Queueing Command 73
+[2026-03-28T06:19:25.206Z] [debug] Searching for devices
+[2026-03-28T06:19:25.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:26.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:27.206Z] [debug] Searching for devices
+[2026-03-28T06:19:27.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:28.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:29.206Z] [debug] Searching for devices
+[2026-03-28T06:19:29.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:30.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:31.206Z] [debug] Searching for devices
+[2026-03-28T06:19:31.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:32.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:33.206Z] [debug] Searching for devices
+[2026-03-28T06:19:33.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:34.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:35.207Z] [debug] Searching for devices
+[2026-03-28T06:19:35.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:36.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:37.207Z] [debug] Searching for devices
+[2026-03-28T06:19:37.978Z] [debug] Queueing Command 73
+[2026-03-28T06:19:38.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:39.208Z] [debug] Searching for devices
+[2026-03-28T06:19:39.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:40.969Z] [debug] Queueing Command 73
+[2026-03-28T06:19:41.206Z] [debug] Searching for devices
+[2026-03-28T06:19:41.421Z] [info] SAVING PROFILE 0 START
+[2026-03-28T06:19:41.421Z] [debug] Queueing report 7
+[2026-03-28T06:19:41.422Z] [debug] Sending report of length 10 with size 32 and ID 1
+[2026-03-28T06:19:41.458Z] [debug] Queueing report 22
+[2026-03-28T06:19:41.458Z] [debug] Sending report of length 60 with size 62 and ID 2
+[2026-03-28T06:19:41.459Z] [debug] Queueing report 14
+[2026-03-28T06:19:41.459Z] [debug] Sending report of length 125 with size 254 and ID 3
+[2026-03-28T06:19:41.461Z] [debug] Queueing report 15
+[2026-03-28T06:19:41.461Z] [debug] Sending report of length 146 with size 254 and ID 3
+[2026-03-28T06:19:41.462Z] [debug] Queueing Command 8
+[2026-03-28T06:19:41.553Z] [debug] Queueing report 27
+[2026-03-28T06:19:41.553Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-28T06:19:41.555Z] [debug] Queueing report 27
+[2026-03-28T06:19:41.555Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-28T06:19:41.565Z] [debug] Queueing report 27
+[2026-03-28T06:19:41.565Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-28T06:19:41.632Z] [debug] Queueing report 27
+[2026-03-28T06:19:41.633Z] [debug] Sending report of length 256 with size 510 and ID 4
+[2026-03-28T06:19:41.644Z] [debug] Queueing report 29
+[2026-03-28T06:19:41.644Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T06:19:41.653Z] [debug] Queueing report 17
+[2026-03-28T06:19:41.653Z] [debug] Sending report of length 28 with size 32 and ID 1
+[2026-03-28T06:19:41.672Z] [debug] Queueing report 19
+[2026-03-28T06:19:41.672Z] [debug] Sending report of length 46 with size 62 and ID 2
+[2026-03-28T06:19:41.681Z] [debug] Queueing report 18
+[2026-03-28T06:19:41.681Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T06:19:41.692Z] [debug] Queueing report 20
+[2026-03-28T06:19:41.693Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-28T06:19:41.702Z] [debug] Queueing report 20
+[2026-03-28T06:19:41.702Z] [debug] Sending report of length 159 with size 254 and ID 3
+[2026-03-28T06:19:41.713Z] [debug] Queueing report 20
+[2026-03-28T06:19:41.713Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-28T06:19:41.723Z] [debug] Queueing report 20
+[2026-03-28T06:19:41.724Z] [debug] Sending report of length 9 with size 32 and ID 1
+[2026-03-28T06:19:41.734Z] [debug] Queueing report 21
+[2026-03-28T06:19:41.735Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T06:19:41.745Z] [debug] Queueing report 24
+[2026-03-28T06:19:41.745Z] [debug] Sending report of length 6 with size 32 and ID 1
+[2026-03-28T06:19:41.756Z] [debug] Queueing Command 53
+[2026-03-28T06:19:41.787Z] [debug] Queueing report 26
+[2026-03-28T06:19:41.788Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T06:19:41.788Z] [info] SAVING PROFILE 0 END
+[2026-03-28T06:19:41.788Z] [debug] Queueing Command 72
+[2026-03-28T06:19:41.814Z] [debug] Profile save tracker value for profile  0 289
+[2026-03-28T06:19:41.815Z] [debug] Queueing report 26
+[2026-03-28T06:19:41.815Z] [debug] Sending report of length 54 with size 62 and ID 2
+[2026-03-28T06:19:41.815Z] [debug] Queueing report 23
+[2026-03-28T06:19:41.834Z] [debug] Sending report of length 14 with size 32 and ID 1
+[2026-03-28T06:19:41.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:42.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:43.206Z] [debug] Searching for devices
+[2026-03-28T06:19:43.970Z] [debug] Queueing Command 73
+[2026-03-28T06:19:44.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:45.207Z] [debug] Searching for devices
+[2026-03-28T06:19:45.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:46.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:47.207Z] [debug] Searching for devices
+[2026-03-28T06:19:47.971Z] [debug] Queueing Command 73
+[2026-03-28T06:19:48.335Z] [debug] Setting in focus to  false

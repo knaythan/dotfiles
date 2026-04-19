@@ -1,0 +1,3 @@
+# Tokyo Day — light browser chrome. apply-theme.sh copies flag lines to ~/.config/brave-flags.conf.
+# Chromium/Brave only reads that file at startup; quit the browser fully after changing theme.
+--disable-features=WebUIDarkMode

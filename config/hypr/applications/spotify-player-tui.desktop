@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Spotify
+Comment=Spotify TUI (spotify_player in Ghostty)
+Icon=/home/nayte/.config/waybar/icons/spotify.png
+Exec=/home/nayte/.config/hypr/scripts/launch-spotify-player.sh
+Terminal=false
+StartupWMClass=tui.SpotifyPlayer
+NoDisplay=true

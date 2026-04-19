@@ -1,0 +1,4 @@
+/* Tokyo Night — Rofi theme
+ * Imports layout from rounded-template.rasi (which already carries TN palette).
+ * Override the * block below to remap colors for a different theme. */
+@import "~/.local/share/rofi/templates/rounded-template.rasi"

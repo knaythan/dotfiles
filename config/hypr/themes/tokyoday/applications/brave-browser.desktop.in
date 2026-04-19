@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Brave Web Browser
+GenericName=Web Browser
+Comment=Browse the Web
+Exec=@HYPR_CONFIG@/scripts/launch-browser.sh %U
+TryExec=brave
+Icon=brave-browser
+Terminal=false
+StartupNotify=true
+Categories=Network;WebBrowser;
+StartupWMClass=Brave-browser
+MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;

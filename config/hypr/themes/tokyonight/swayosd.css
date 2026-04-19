@@ -1,0 +1,61 @@
+/* SwayOSD — deployed to ~/.config/swayosd/style.css by apply-theme.sh */
+window#osd {
+  border-radius: 16px;
+  border: none;
+  background: rgba(26, 27, 38, 0.92);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+}
+
+window#osd #container {
+  margin: 20px 24px;
+  min-width: 300px;
+}
+
+window#osd image,
+window#osd label {
+  color: #a9b1d6;
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Symbols Nerd Font Mono",
+    monospace;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+window#osd progressbar:disabled,
+window#osd image:disabled {
+  opacity: 0.45;
+}
+
+window#osd progressbar,
+window#osd segmentedprogress {
+  min-height: 8px;
+  border-radius: 999px;
+  background: transparent;
+  border: none;
+}
+
+window#osd trough,
+window#osd segment {
+  min-height: inherit;
+  border-radius: inherit;
+  border: none;
+  background: rgba(169, 177, 214, 0.22);
+}
+
+window#osd progress,
+window#osd segment.active {
+  min-height: inherit;
+  border-radius: inherit;
+  border: none;
+  background: #7aa2f7;
+}
+
+window#osd segment {
+  margin-left: 8px;
+}
+
+window#osd segment:first-child {
+  margin-left: 0;
+}

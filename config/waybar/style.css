@@ -1,0 +1,500 @@
+/* Colors injected by apply-theme.sh — edit ~/.config/hypr/themes/<name>/waybar-colors.css */
+@import "colors.css";
+
+/* Icon fonts: ~/.local/share/fonts/nerd/ (JetBrainsMono Nerd Font + Symbols Nerd Font Mono) */
+/* omarchy menu glyph: ~/.local/share/fonts/omarchy.ttf */
+
+* {
+  /* Transparent so only the inner box paints the bar; avoids opaque module tiles */
+  background-color: transparent;
+  color: @foreground;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Symbols Nerd Font Mono",
+    monospace;
+  font-size: 17px;
+}
+
+/*
+ * Layer-shell margins in JSON sometimes feel like “no change” when padding is only on
+ * window#waybar (GTK often ignores it). Keep outer window transparent so the inner box’s
+ * margin shows real inset; wallpaper shows in the gap. JSON "margin" also insets the surface.
+ */
+window#waybar {
+  background-color: transparent;
+  color: @foreground;
+}
+
+window#waybar > box {
+  background-color: @background_bar;
+  margin: 4px 4px 0;
+  padding: 0 10px;
+  border-radius: 10px;
+}
+
+#custom-updates {
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 5px 20px 5px 20px;
+  border: solid 3px;
+  border-color: @module_muted;
+  transition: background 0.3s ease, border-radius 0.3s ease;
+  color: @foreground;
+}
+
+#custom-updates:hover {
+  border-radius: 20px 5px 20px 5px;
+}
+
+/* GTK draws default button chrome; without this, icon modules look like tall rectangles */
+window#waybar button {
+  min-height: 0;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  -gtk-icon-shadow: none;
+}
+
+window#waybar button > image,
+window#waybar image {
+  background-color: transparent;
+}
+
+/* Taskbar icons: let hover/active paint the image area (see #taskbar rules below) */
+window#waybar #taskbar button > image {
+  background-color: transparent;
+}
+
+window#waybar label {
+  background-color: transparent;
+}
+
+/* Status / tray modules: strip GTK button fill (avoids tall rectangles on icon-only buttons) */
+window#waybar #bluetooth button,
+window#waybar #network button,
+window#waybar #custom-brightness-ddcci button,
+window#waybar #pulseaudio button,
+window#waybar #battery button,
+window#waybar #memory button,
+window#waybar #custom-expand-icon button,
+window#waybar #custom-spotify button,
+window#waybar #custom-cava button {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  -gtk-icon-shadow: none;
+}
+
+window#waybar #tray > * {
+  background-color: transparent;
+}
+
+window#waybar #tray button {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  -gtk-icon-shadow: none;
+}
+
+.modules-left {
+  margin-left: 0;
+}
+
+.modules-right {
+  margin-right: 0;
+}
+
+.modules-center {
+  padding: 0;
+}
+
+#custom-omarchy {
+  font-size: 26px;
+  padding: 0 4px;
+  margin: 0 14px 0 8px;
+}
+
+#custom-omarchy:hover {
+  color: @accent;
+}
+
+/* Spotify + cava modules — same 17px as global bar text (not launcher-sized) */
+/*
+ * Global * ends with `monospace` → missing glyphs fall back to a Latin-only mono font (tofu for
+ * CJK/Arabic/etc.). Put Noto *before* monospace here; install noto-fonts-cjk, noto-fonts,
+ * optional noto-fonts-emoji. (#custom-spotify is the module label in Waybar — no child label.)
+ *
+ * Keep icon + track in one custom module: Waybar tags each custom GtkLabel with `text-button`;
+ * two modules side by side make the theme paint a wide button background on the title that
+ * overlaps the icon. One combined Pango line avoids that.
+ */
+#custom-spotify {
+  padding: 0 4px;
+  margin: 0 2px 0 6px;
+  font-size: 17px;
+  font-feature-settings: "tnum";
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK JP",
+    "Noto Sans CJK KR",
+    "Source Han Sans SC",
+    "Source Han Sans TC",
+    "Source Han Sans",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    "Noto Sans Devanagari",
+    "Noto Sans Thai",
+    "Noto Sans",
+    "Symbols Nerd Font Mono",
+    "Noto Color Emoji",
+    sans-serif;
+}
+
+/*
+ * Match #clock visual weight: global * uses @foreground (#a9b1d6); clock uses @clock_primary (#c0caf5).
+ * GTK nests label under button — set color/opacity on both so nothing stays dimmed.
+ */
+#custom-spotify.playing,
+#custom-spotify.paused,
+#custom-spotify.open {
+  color: @clock_primary;
+  opacity: 1;
+}
+
+#custom-spotify.playing button,
+#custom-spotify.playing label,
+#custom-spotify.paused button,
+#custom-spotify.paused label,
+#custom-spotify.open button,
+#custom-spotify.open label {
+  color: @clock_primary;
+  opacity: 1;
+}
+
+#custom-spotify.paused,
+#custom-spotify.paused button,
+#custom-spotify.paused label {
+  opacity: 0.94;
+}
+
+/* Idle / stopped: icon stays visible, dimmed (playing + track use .playing / .paused above). */
+#custom-spotify.inactive,
+#custom-spotify.inactive button,
+#custom-spotify.inactive label {
+  color: @module_muted;
+  opacity: 0.55;
+}
+
+/* Cava strip: same rhythm as Spotify; color comes from theme (no hardcoded hex in script). */
+#custom-cava {
+  padding: 0 4px;
+  margin: 0 10px 0 2px;
+  font-size: 17px;
+  font-feature-settings: "tnum";
+  color: @foreground;
+}
+
+#custom-cava.playing {
+  color: @foreground;
+}
+
+#custom-cava.paused {
+  opacity: 0.72;
+}
+
+#custom-cava.inactive {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+}
+
+#taskbar {
+  padding: 0 0 0 9px;
+}
+
+/* Higher specificity than `window#waybar button` so border/hover styles apply */
+window#waybar #taskbar button {
+  min-height: 0;
+  padding: 3px 6px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  transition:
+    padding 200ms cubic-bezier(0.25, 0.85, 0.3, 1),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    opacity 200ms ease;
+}
+
+window#waybar #taskbar button:hover {
+  padding: 6px 6px;
+  background-color: @taskbar_hover_bg;
+  border-color: @accent_hover_border;
+}
+
+/* Do not paint image/box: stacking a second fill reads lighter than the button */
+window#waybar #taskbar button:hover image,
+window#waybar #taskbar button:hover box {
+  background-color: transparent;
+  background-image: none;
+}
+
+window#waybar #taskbar button.active {
+  background-color: @taskbar_active_bg;
+  border-color: transparent;
+  box-shadow: inset 0 -3px 0 @accent;
+}
+
+window#waybar #taskbar button.active image,
+window#waybar #taskbar button.active box {
+  background-color: transparent;
+  background-image: none;
+}
+
+window#waybar #taskbar button.active:hover {
+  background-color: @taskbar_active_hover_bg;
+  border-color: @accent_active_hover_border;
+  box-shadow: inset 0 -3px 0 @accent;
+}
+
+window#waybar #taskbar button.active:hover image,
+window#waybar #taskbar button.active:hover box {
+  background-color: transparent;
+  background-image: none;
+}
+
+window#waybar #taskbar button.minimized {
+  opacity: 0.55;
+}
+
+window#waybar #taskbar button.minimized:hover {
+  opacity: 0.78;
+}
+
+/* Avoid `all: initial` here — GTK can drop Nerd Font fallbacks for PUA glyphs */
+#workspaces button {
+  min-height: 0;
+  min-width: 16px;
+  padding: 0 14px;
+  margin: 0 6px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background-color: transparent;
+  background-image: none;
+  color: @foreground;
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Symbols Nerd Font Mono",
+    monospace;
+  font-size: 17px;
+}
+
+#workspaces button.empty {
+  opacity: 0.5;
+}
+
+/* Right-side leading edge + bluetooth / network — 5px rhythm toward brightness. */
+#tray,
+#memory,
+#bluetooth,
+#network,
+#custom-expand-icon {
+  margin: 0 5px;
+  padding: 0 4px;
+}
+
+/* Brightness: keep normal gap after network; slightly less margin before pulse. */
+#custom-brightness-ddcci {
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 5px;
+  margin-right: 3px;
+  padding: 0 4px;
+}
+
+/*
+ * Tighter gaps only: brightness→pulse, pulse→time, time→battery.
+ * Label margins only — does not change format strings (icon↔value).
+ */
+#pulseaudio,
+#clock,
+#custom-clock,
+#battery {
+  margin: 0 3px;
+  padding: 0 4px;
+}
+
+window#waybar .modules-right button {
+  background-color: transparent;
+  background-image: none;
+}
+
+/* Align volume / brightness / memory / battery digits like the clock */
+#custom-brightness-ddcci,
+#pulseaudio,
+#memory,
+#battery {
+  font-feature-settings: "tnum";
+}
+
+tooltip {
+  padding: 7px 12px;
+  /* Tooltips stay mostly solid for readability on busy wallpapers */
+  background-color: @tooltip_background;
+  color: @tooltip_foreground;
+  border: 1px solid @tooltip_border;
+  border-radius: 8px;
+}
+
+tooltip label {
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Symbols Nerd Font Mono",
+    monospace;
+  font-size: 16px;
+  color: @tooltip_foreground;
+}
+
+/*
+ * SNI context menus (GtkMenu) inherit `* { background: transparent }` and become unreadable.
+ * Match window#waybar > box: rounded fill only — no border (GTK draws borders rectangular and
+ * they read as a box around the radius). Drop menu window decoration shadow if present.
+ */
+menu {
+  background-color: @background_bar;
+  color: @foreground;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  /* Same corner radius as the main bar inner box */
+  border-radius: 14px;
+  padding: 4px 0;
+}
+
+window#waybar menu {
+  background-color: @background_bar;
+  color: @foreground;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  border-radius: 14px;
+  padding: 4px 0;
+}
+
+/* GtkMenu uses a separate popup toplevel (not under #tray in the widget tree). */
+#tray window {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+#tray window decoration {
+  border: none;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+  background-color: transparent;
+}
+
+/*
+ * Do not style `window.popup` here: a transparent shell (fcc1a50) hid tooltips because GTK’s
+ * tooltip popups share that name and often lack a `.tooltip` class. GTK’s CSS parser also rejects
+ * `:has()`, so menu popups can’t be targeted safely. Tray menus still use `#tray window` + `menu`.
+ */
+
+menu menuitem,
+#tray menu menuitem,
+window#waybar menu menuitem {
+  background-color: transparent;
+  color: @foreground;
+  padding: 5px 14px;
+  min-height: 22px;
+}
+
+menu menuitem label,
+#tray menu menuitem label,
+window#waybar menu menuitem label {
+  color: @foreground;
+}
+
+menu menuitem:hover,
+#tray menu menuitem:hover,
+window#waybar menu menuitem:hover {
+  background-color: @taskbar_hover_bg;
+}
+
+menu menuitem:hover label,
+#tray menu menuitem:hover label,
+window#waybar menu menuitem:hover label {
+  color: @foreground;
+}
+
+menu separator,
+#tray menu separator,
+window#waybar menu separator {
+  background-color: @menu_separator;
+  min-height: 1px;
+  margin: 4px 10px;
+  padding: 0;
+}
+
+menu menuitem:disabled,
+#tray menu menuitem:disabled,
+window#waybar menu menuitem:disabled {
+  color: alpha(@foreground, 0.45);
+}
+
+#clock,
+#custom-clock {
+  font-weight: 600;
+  font-feature-settings: "tnum";
+  color: @clock_primary;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+#custom-screenrecording-indicator,
+#custom-idle-indicator,
+#custom-notification-silencing-indicator {
+  min-width: 16px;
+  margin-left: 7px;
+  margin-right: 0;
+  font-size: 14px;
+  padding-bottom: 1px;
+}
+
+#custom-screenrecording-indicator.active {
+  color: @indicator_alert;
+}
+
+#custom-idle-indicator.active,
+#custom-notification-silencing-indicator.active {
+  color: @indicator_alert;
+}
+
+@keyframes blink {
+  to {
+    background-color: @indicator_blink_bg;
+    color: @foreground;
+  }
+}

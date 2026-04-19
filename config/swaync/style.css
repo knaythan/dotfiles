@@ -1,0 +1,142 @@
+/*
+ * Multilingual notification text: global GTK uses JetBrains Mono (gtk-font-name), which has no
+ * CJK/Arabic/etc. Override summary/body/Mpris/control-center labels with a Noto + Source Han stack
+ * (install noto-fonts-cjk, noto-fonts-extra, noto-fonts-emoji; optional adobe-source-han-sans-otc-fonts).
+ * Loaded on top of /etc/xdg/swaync/style.css defaults.
+ */
+
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .summary,
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .body,
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .time {
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK JP",
+    "Noto Sans CJK KR",
+    "Source Han Sans SC",
+    "Source Han Sans TC",
+    "Source Han Sans",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    "Noto Sans Devanagari",
+    "Noto Sans Thai",
+    "Noto Sans",
+    "Symbols Nerd Font Mono",
+    "Noto Color Emoji",
+    sans-serif;
+}
+
+.floating-notifications .notification .notification-content .text-box .summary,
+.floating-notifications .notification .notification-content .text-box .body,
+.floating-notifications .notification .notification-content .text-box .time {
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK JP",
+    "Noto Sans CJK KR",
+    "Source Han Sans SC",
+    "Source Han Sans TC",
+    "Source Han Sans",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    "Noto Sans Devanagari",
+    "Noto Sans Thai",
+    "Noto Sans",
+    "Symbols Nerd Font Mono",
+    "Noto Color Emoji",
+    sans-serif;
+}
+
+.control-center .control-center-list .notification .notification-content .text-box .summary,
+.control-center .control-center-list .notification .notification-content .text-box .body,
+.control-center .control-center-list .notification .notification-content .text-box .time {
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK JP",
+    "Noto Sans CJK KR",
+    "Source Han Sans SC",
+    "Source Han Sans TC",
+    "Source Han Sans",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    "Noto Sans Devanagari",
+    "Noto Sans Thai",
+    "Noto Sans",
+    "Symbols Nerd Font Mono",
+    "Noto Color Emoji",
+    sans-serif;
+}
+
+.notification-group .notification-group-headers .notification-group-header {
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK JP",
+    "Noto Sans CJK KR",
+    "Source Han Sans SC",
+    "Source Han Sans TC",
+    "Source Han Sans",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    "Noto Sans Devanagari",
+    "Noto Sans Thai",
+    "Noto Sans",
+    "Symbols Nerd Font Mono",
+    "Noto Color Emoji",
+    sans-serif;
+}
+
+.widget-mpris .widget-mpris-player .mpris-overlay .widget-mpris-title,
+.widget-mpris .widget-mpris-player .mpris-overlay .widget-mpris-subtitle {
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK JP",
+    "Noto Sans CJK KR",
+    "Source Han Sans SC",
+    "Source Han Sans TC",
+    "Source Han Sans",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    "Noto Sans Devanagari",
+    "Noto Sans Thai",
+    "Noto Sans",
+    "Symbols Nerd Font Mono",
+    "Noto Color Emoji",
+    sans-serif;
+}
+
+.widget-title > label,
+.widget-dnd label,
+.widget-label > label,
+.control-center .control-center-list-placeholder {
+  font-family:
+    "JetBrainsMono Nerd Font",
+    "JetBrainsMono NF",
+    "Noto Sans CJK SC",
+    "Noto Sans CJK TC",
+    "Noto Sans CJK JP",
+    "Noto Sans CJK KR",
+    "Source Han Sans SC",
+    "Source Han Sans TC",
+    "Source Han Sans",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    "Noto Sans Devanagari",
+    "Noto Sans Thai",
+    "Noto Sans",
+    "Symbols Nerd Font Mono",
+    "Noto Color Emoji",
+    sans-serif;
+}
