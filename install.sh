@@ -25,7 +25,7 @@ link_config_dir() {
 	echo "Linked $name -> $src"
 }
 
-for pkg in alacritty fastfetch ghostty gtk-3.0 gtk-4.0 hypr lvsk-calendar nvim pulse rofi session swaync swayosd waybar wootility; do
+for pkg in alacritty fastfetch ghostty gtk-3.0 gtk-4.0 hypr lvsk-calendar nvim pulse rofi session swaync swayosd waybar; do
 	link_config_dir "$pkg"
 done
 

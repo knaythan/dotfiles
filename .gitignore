@@ -1,4 +1,5 @@
 **/__pycache__/
 *.pyc
 .DS_Store
-wootility/Cache/
+# Wootility is mostly Chromium-style app data (cookies, GPU cache); keep it only under ~/.config.
+/config/wootility/

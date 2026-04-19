@@ -1,6 +1,0 @@
-2026/03/27-23:19:01.352 7377 Reusing MANIFEST /home/nayte/.config/wootility/Local Storage/leveldb/MANIFEST-000001
-2026/03/27-23:19:01.386 7377 Recovering log #16
-2026/03/27-23:19:01.387 7377 Reusing old log /home/nayte/.config/wootility/Local Storage/leveldb/000016.log 
-2026/03/27-23:20:01.392 7377 Level-0 table #20: started
-2026/03/27-23:20:01.408 7377 Level-0 table #20: 16015 bytes OK
-2026/03/27-23:20:01.421 7377 Delete type=0 #16
